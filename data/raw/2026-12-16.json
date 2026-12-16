@@ -1,0 +1,1389 @@
+[
+  {
+    "id": "http://arxiv.org/abs/2612.25139v1",
+    "title": "BanDiT: Pruning Frozen Diffusion Transformers Once for Any Budget",
+    "published": "2026-12-15T18:58:23Z",
+    "authors": [
+      "Walter Simoncini",
+      "Dheeraj Varghese",
+      "Pedro M. P. Curvo",
+      "Gertjan J. Burghouts",
+      "Cees G. M. Snoek"
+    ],
+    "abstract": "Diffusion Transformers (DiTs) incur high inference costs by evaluating a large network at every sampling step. Pruning reduces this cost, but existing methods either correct the pretrained weights separately for each target sparsity, or train the network itself to support several sparsities. We propose BanDiT (Budget-adaptive nested DiT), which makes a pretrained DiT elastic while keeping its weights frozen. BanDiT ranks the components of the network by their effect on the generated sample, the endpoint of the sampling trajectory, and obtains any sparsity by removing the lowest-ranked units first. Every sparsity is thus served by the same weights, and can change from one sampling step to the next. To recover the quality lost to pruning, we train a small adapter with 0.9% of the parameters, conditioned on the current sparsity. On ImageNet 256x256, a single frozen DiT-XL/2 with 40% of its compute removed reaches near-dense quality and outperforms pruning methods that correct the weights separately for each sparsity.",
+    "category": "cs.LG",
+    "link": "https://arxiv.org/abs/2612.25139v1",
+    "topic": "计算机/机器学习"
+  },
+  {
+    "id": "http://arxiv.org/abs/2612.25133v1",
+    "title": "Training for Track & Field: A Benchmark of Machine-Learning-Based Track Finders in High-Luminosity LHC Conditions",
+    "published": "2026-12-15T18:56:58Z",
+    "authors": [
+      "Benjamin Huth",
+      "Daniel Murnane"
+    ],
+    "abstract": "Machine learning (ML) track-finders present a promising direction for reconstructing multiple exotic and unconventional track signatures, with one approach. This first requires knowing how well they perform the simpler task of reconstructing conventional tracks, but published results use different datasets, particle selections and definitions of a matched track. We compare graph neural network (GNN) and transformer track-finders with the combinatorial Kalman filter (CKF) tracks of the open ColliderML dataset, on simulated top-quark pair events at a pileup of 200, with one common evaluation. We first establish which published models scale to this high-luminosity environment out of the box. To improve performance, we then explore 37 configurations at a pileup of 0, across graph-based models, object condensation, binned track parameters, MaskFormers and others. We select three representative MaskFormers and train them at a pileup of 200. With a matching that requires a track-particle overlap of at least 90%, the most performant of the configurations achieves 93.31% efficiency, compared with 92.73% for the GNN pipeline and 82.92% for the CKF tracks. At high transverse momentum, the CKF tracks are still the most efficient. We release the code, the trained models and the evaluation.",
+    "category": "cs.LG",
+    "link": "https://arxiv.org/abs/2612.25133v1",
+    "topic": "计算机/机器学习"
+  },
+  {
+    "id": "http://arxiv.org/abs/2612.25112v1",
+    "title": "NeoGFM: A Prior-Fitted Graph Foundation Model for Node and Link Tasks",
+    "published": "2026-12-15T18:50:58Z",
+    "authors": [
+      "Borun Shi",
+      "Alfred Clemedtson"
+    ],
+    "abstract": "Graphs naturally represent a variety of real-world connected data. Many graph problems map to predictive tasks on nodes and edges. Classical algorithmic methods and supervised machine learning models such as graph neural networks have been used to solve such problems. However, they often underperform, are bottlenecked by expressiveness, or require significant end-user expertise. Recent advances in prior-data fitted networks on tabular data have revolutionized classification and regression on this similar modality. In this paper, we introduce NeoGFM. It is a transformer-based model with neighbour attention trained on synthetic graph prior that support node and link tasks. We introduce a general graph prior generating scheme that creates diverse graphs with complex interactions between node features, targets and topology. We benchmark on 41 real-world datasets using comprehensive evaluation protocols, against classical methods, graph neural networks and other graph foundation models. NeoGFM consistently ranks among the top, while having faster inference and lower memory overhead. We provide detailed analysis of our prior, architecture and training process. All code and weights are open-sourced.",
+    "category": "cs.LG",
+    "link": "https://arxiv.org/abs/2612.25112v1",
+    "topic": "计算机/机器学习"
+  },
+  {
+    "id": "http://arxiv.org/abs/2612.25092v1",
+    "title": "Tokenizer Choice and the Measured AdamW--SGD Gap in Small Language Models",
+    "published": "2026-12-15T18:43:33Z",
+    "authors": [
+      "Anastasiia Barkina",
+      "Arsenii Varaksin",
+      "Dmitrii Koptev",
+      "Dmitrii Rovnyago",
+      "Vitalii Antipovich"
+    ],
+    "abstract": "Token-frequency imbalance is one proposed reason AdamW outperforms SGD in language modeling. We examine how tokenizer choice changes the measured SGD-minus-AdamW validation-loss gap in a small GPT-2 model on TinyStories and WikiText-103. Defining rare tokens as a fixed fraction of the vocabulary selects very different shares of token occurrences. We instead use five common limits on the share of training-token occurrences assigned to rare types. At 10,000 steps, Standard BPE has larger rare-target gaps than Shifted and boundary-free BPE at every limit, on both corpora and in all three seeds. At the 1\\% limit on TinyStories, the gaps are 2.00, 0.44, and 0.47 nats per selected target, respectively. Both variants nevertheless have larger mean whole-validation per-target gaps at this horizon. On TinyStories spans labeled rare by one tokenizer but frequent by another, the larger gap per source byte is associated with the tokenizer using rare tokens. Fresh runs also show smaller rare-to-frequent relative parameter updates under Standard than Shifted BPE. Tokenization changes prediction units and modeled information, so these diagnostics neither rank common-text quality nor isolate a frequency mechanism. A smaller rare-target gap is therefore not, by itself, evidence of better optimization.",
+    "category": "cs.LG",
+    "link": "https://arxiv.org/abs/2612.25092v1",
+    "topic": "计算机/机器学习"
+  },
+  {
+    "id": "http://arxiv.org/abs/2612.25084v1",
+    "title": "Pattern Storage and Retrieval in CA3-Inspired Spiking Neural Networks at Reduced Scales",
+    "published": "2026-12-15T18:42:20Z",
+    "authors": [
+      "Ribka Tiruneh",
+      "Joseph A. Kilgore",
+      "Gina C. Adam"
+    ],
+    "abstract": "Understanding which features of biological neural circuits are needed for stable memory storage and pattern completion can guide the design of adaptive and energy-efficient artificial neural networks. The hippocampal CA3 region is believed to support associative memory through recurrent excitation, inhibitory regulation, and synaptic plasticity. Although full-scale CA3 models have demonstrated robust cell-assembly formation and retrieval, whether these functions persist in highly reduced networks with severe size and connectivity constraints remains unclear. We investigate associative memory and pattern completion in CA3-inspired spiking neural networks with three cell types, reduced by scale factors of 1:100, 1:1,000 and 1:10,000 and compare them with a full-scale model of 84,053 neurons. We propose a joint optimization of resting activity, firing rates and memory, and use it to tune the network parameters. We evaluate retrieval with a correlation-based reconstruction score. We also report other memory measures precision, recall, and the specificity of recall to the cued assembly. When half of an assembly was cued, the reduced networks completed patterns on held-out random seeds at least as accurately as the full-scale network and almost no cell outside the cued assembly fired. Even when only 30% of the assembly was cued, recall stayed accurate, failing only in cases of severe pattern degradation or insufficient training. One recall in the reduced networks required 51 to 904 times fewer synaptic operations than in the full-scale network, in which most synaptic operations were due to background activity and interneuron types not included in the reduced networks. These results indicate that core CA3-like associative-memory properties can persist under strong structural and activity constraints and motivate compact, biologically grounded approaches to neuromorphic memory.",
+    "category": "cs.LG",
+    "link": "https://arxiv.org/abs/2612.25084v1",
+    "topic": "计算机/机器学习"
+  },
+  {
+    "id": "http://arxiv.org/abs/2612.25083v1",
+    "title": "Recency Decayed Prioritization for Context Estimation in Contextual MDPs",
+    "published": "2026-12-15T18:42:01Z",
+    "authors": [
+      "Param Budhraja",
+      "Aditya Gangrade",
+      "Alex Olshevsky",
+      "Venkatesh Saligrama"
+    ],
+    "abstract": "Deploying reinforcement learning policies in the real world requires adapting to environments whose dynamics vary with external conditions. We model this using the contextual Markov Decision Process (cMDP) framework, in which a family of environments is indexed by a low-dimensional context that is unobserved at deployment. The standard approach pairs a ``universal policy\", trained with access to the true context, with a context estimator that infers the context from the observed state-action history. The estimator is trained on a buffer filled over several rounds by progressively more accurate estimators, so transitions collected early are drawn from a state-action distribution far from the one encountered at deployment; sampling the buffer uniformly therefore spends the limited capacity of the estimator on stale data. We instead prioritize experiences, along two complementary notions of informativeness: the difficulty of a transition, measured by the error the estimator currently makes on it, and its recency, measured by the number of rounds elapsed since it was collected. Combining the two yields Recency Decayed Prioritization (RDP), which discounts a transition geometrically in its age rather than discarding old data outright, so that the diversity early rounds provide is retained. Across six Gym and Brax environments and three capacity-matched estimator architectures, prioritization lowers the worst-case robustness gap relative to uniform sampling in every case: by 35 percentage points for the feedforward estimator and by 3--4 percentage points for the recurrent ones.",
+    "category": "cs.LG",
+    "link": "https://arxiv.org/abs/2612.25083v1",
+    "topic": "计算机/机器学习"
+  },
+  {
+    "id": "http://arxiv.org/abs/2612.25079v1",
+    "title": "Multiscale Scientific Machine Learning Needs Scale-Resolved Evaluation and Design",
+    "published": "2026-12-15T18:39:21Z",
+    "authors": [
+      "Yuxuan Bao",
+      "Xingyue Zhang",
+      "Mars Liyao Gao",
+      "J. Nathan Kutz"
+    ],
+    "abstract": "Scientific machine learning often models multiscale systems, whose variability spans many interacting time scales. Machine-learning models of such systems are nevertheless compared with aggregate scores, chiefly the root-mean-square error (RMSE) and the Structural Similarity Index Measure (SSIM). We argue that multiscale scientific machine learning requires scale-resolved evaluation and scale-aware design. The squared normalized RMSE is exactly an energy-weighted average of the errors in each band, so weak-band errors are discounted in proportion to their energy, and a single score merges amplitude and timing errors. We propose a protocol that decomposes the field with a filter bank whose bands sum exactly to the field and reports, for each band, the amplitude ratio, correlation and concordance error, summarized by a band-balanced concordance error (BB-CE). On two synthetic systems with known verdicts, aggregate scores leave failures in different bands indistinguishable or rank them by the system's energy partition, not the defect. On sea surface temperature (SST) in the equatorial Pacific and Global Navigation Satellite System (GNSS) displacements in Cascadia, reconstructed from a few point sensors, three established sparse-sensing architectures do not, without scale-aware design, consistently outperform a ridge regression on the same sensors, which is a strong, simple baseline. A residual correction designed from the per-band diagnosis improves the weak bands, most clearly for SST, where every model's BB-CE falls 7-14% below the baseline's, although the weakest band remains hardest to reconstruct. Open challenges remain: designing stages each responsible for a data-determined range of scales, representing cross-scale interactions, and learning interpretable weak-band dynamics.",
+    "category": "cs.LG",
+    "link": "https://arxiv.org/abs/2612.25079v1",
+    "topic": "计算机/机器学习"
+  },
+  {
+    "id": "http://arxiv.org/abs/2612.25078v1",
+    "title": "Estimating LLM Serving Latency Near and Beyond the Training Data",
+    "published": "2026-12-15T18:38:29Z",
+    "authors": [
+      "Yasmin Moslem",
+      "John D. Kelleher"
+    ],
+    "abstract": "Choosing hardware for serving a large language model (LLM) requires latency estimates for GPUs and models that have not been measured. In this work, we investigate how the error of such estimates changes when the GPU, the model, or the deployment's configuration differs from the training data, and how much one measured run on the target GPU improves them. We predict time per output token (TPOT) with a roofline bound computed from public specifications and with learned corrections to it. We hold out GPUs, GPU families, models, and attention designs from 3,286 runs of the public InferenceX benchmark. We then test the methods blind on five batches of our own measurements on eleven GPUs, released as ServeRoofline-Bench. Near the training data, the learned methods have median TPOT errors of 11.7 to 12.4%, against 68.5% for the bound. On our runs, corrections trained on InferenceX alone overestimate latency on about nine runs in ten. Most InferenceX runs serve large models on four or eight GPUs and stay far below the bound, while most of ours use one or two GPUs and come close to it. Adding 530 of our runs to the InferenceX training data reduces the correction's median error from 63.0% to 11.5% on three GPUs absent from all training data, with models that are in our training runs. Scored on held-out InferenceX runs, the same addition significantly lowers the error at three of the six hold-out levels and raises it by 2.7 points at one. With one short run on the target GPU, rescaling the bound gives a median error below 7% in every blind test on NVIDIA GPUs, and 21.7 to 23.3% on AMD MI350X. On our NVIDIA runs, a correction trained on similar runs has a lower median error than the bound alone in every blind test where it was scored. We also release ServeRoofline, a tool that estimates TPOT before a deployment is measured, with or without one run on the target GPU.",
+    "category": "cs.LG",
+    "link": "https://arxiv.org/abs/2612.25078v1",
+    "topic": "计算机/机器学习"
+  },
+  {
+    "id": "http://arxiv.org/abs/2612.25141v1",
+    "title": "SafeUMM: Safety Alignment of Unified Multimodal Models with Learned Refinement and Utility-Aware Rewards",
+    "published": "2026-12-15T18:58:43Z",
+    "authors": [
+      "Viet Nguyen",
+      "Chi Tran",
+      "Anh Nguyen",
+      "Vishal M. Patel"
+    ],
+    "abstract": "Unified multimodal models (UMMs) integrate multimodal understanding and image generation within a single model, but improving safety across both capabilities while preserving utility remains challenging. Our analysis shows that directly optimizing both tasks with GRPO and safety rewards improves understanding safety but does not improve image safety, whereas zero-shot prompt rewriting improves image safety but weakens generation quality on benign prompts. We propose SafeUMM, a safety alignment framework for UMMs that combines learned prompt refinement with utility-aware reward design. SafeUMM uses the model's understanding ability to rewrite harmful generation requests into safer alternatives before image synthesis, while leaving benign requests unchanged. To guide this process, we design rewards that balance safety with helpfulness, preservation of benign intent, and image faithfulness. These rewards discourage the model from achieving safety by discarding useful content. Understanding, refinement, and generation are jointly optimized with GRPO using separate advantages for each branch. Experiments on Janus-Pro and BAGEL show that SafeUMM improves safety in both understanding and generation while largely preserving their general capabilities.",
+    "category": "cs.CL",
+    "link": "https://arxiv.org/abs/2612.25141v1",
+    "topic": "计算机/自然语言处理"
+  },
+  {
+    "id": "http://arxiv.org/abs/2612.25135v1",
+    "title": "The Case for Machine Cognition",
+    "published": "2026-12-15T18:57:25Z",
+    "authors": [
+      "Adrian de Wynter",
+      "Mervat Abassy",
+      "Dominika Agnieszka Długosz",
+      "Xiangjue Dong",
+      "Karolina Drożdż",
+      "Anubhav Jangra",
+      "Jiseon Kim",
+      "Wei Li",
+      "Afra Mashhadi",
+      "Trung V. Phan",
+      "Kunal Samanta",
+      "Sunayana Samavedam",
+      "Tangming Yuan"
+    ],
+    "abstract": "Learnt artificial systems now display capabilities that invite cognitive description (analogy, planning, apparent theory of mind) alongside failures that no human or animal would show. Research on these systems spans machine learning, psychology, neuroscience, linguistics, and philosophy, each with its own methods, definitions, and standards of evidence. As a result, findings are difficult to compare and sometimes contradictory, and proposals to improve their rigour have themselves developed largely in parallel. We argue that \\textbf{machine cognition}, the study of the cognitive processes (if any) underlying the behaviour of learnt machines, should be established as a branch of cognitive science, complementary to the study of human and non-human animal cognition. Evidence suggests that machines are not wholly distinct from biological cognisers. Yet their characteristics (they can be copied, reset, ensembled, and inspected at will) mean that theories built for organisms account for only part of their behaviour, and that methods built for organisms do not transfer automatically. The remainder must be studied on its own terms, with methods that neither presuppose nor rule out human-like processes. Bringing existing efforts under shared levels of analysis and principles, and building a community around them, would make results easier to interpret, compare, and build upon. To this end, we propose (i) a scope defined by an explanatory gap rather than by contested notions such as intelligence or consciousness; (ii) Marr's levels of analysis, extended with a learning level, as a common framework for stating claims; (iii) methodological principles adapted from cognitive science and related fields; (iv) an agenda of open problems; and (v) concrete changes to how claims about machine cognition are reported and reviewed.",
+    "category": "cs.CL",
+    "link": "https://arxiv.org/abs/2612.25135v1",
+    "topic": "计算机/自然语言处理"
+  },
+  {
+    "id": "http://arxiv.org/abs/2612.25128v1",
+    "title": "Hearing Notes, Missing Melodies: Why Frontier Audio Models Need Relational Pitch Geometry",
+    "published": "2026-12-15T18:56:04Z",
+    "authors": [
+      "Haochen Luo Qi Liu"
+    ],
+    "abstract": "Audio language models can now name single musical notes and tell which of two notes is higher. Yet their relative pitch, the intervals and chords that make up melody and harmony, lags far behind. We argue that the bottleneck is structural: audio tokens do not expose the translation symmetry of log-frequency pitch. We introduce Pitch-RoPE, a lightweight side stream that brings rotary position embeddings (RoPE) to pitch. It rotates attention by log-frequency, making intervals invariant to transposition. A third-order chroma bispectrum separates chords that share the same pairwise intervals, such as major and minor. A gate reading only the question learns by itself whether a question needs relative pitch, absolute pitch or neither, without routing labels and even for unseen phrasings. Trained on about 49k pitch items from four synthetic waveforms, Pitch-RoPE on Qwen2.5-Omni-7B raises the official PitchBench relative-pitch score from 36.3% for same-data fine-tuning to 51.9% and harmony from 23.2% to 53.5%, leads GPT-6.3 Astra by 47 to 79 points on intervals and chords, and reaches 82.9% and 83.1% on real guitar melodies and chords from MusicListenBench and 86.0% on 34 real instruments never seen in training, while preserving speech and general audio. Ablations confirm that the gain comes from the geometry itself, and the recipe transfers unchanged to other audio language models, as shown on Audio Flamingo 3 and Gemma 4. Code: https://github.com/Haochen-Luo/pitch-rope",
+    "category": "cs.CL",
+    "link": "https://arxiv.org/abs/2612.25128v1",
+    "topic": "计算机/自然语言处理"
+  },
+  {
+    "id": "http://arxiv.org/abs/2612.25075v1",
+    "title": "Theta: A Foundation Model of Neural Networks",
+    "published": "2026-12-15T18:37:40Z",
+    "authors": [
+      "Boris Knyazev",
+      "Urban Lutz",
+      "Damian Falk",
+      "David Jin",
+      "Aron Asefaw",
+      "Léo Meynent",
+      "Moritz Grävinghoff",
+      "Tobias Ettling",
+      "Konstantinos Tzevelekakis",
+      "Rico Städeli",
+      "Damian Borth"
+    ],
+    "abstract": "Today's neural networks learn from text, images, or code. We introduce Theta, a foundation model that learns from neural networks themselves by encoding and decoding their weights directly. Theta is a family of transformer autoencoders (200M, 1B, and 3B parameters), each pretrained without labels on 170B weight tokens from 50,000 open-weight models, which we curate from a pool of more than 3.2 million models on Hugging Face. It compresses the weights of an arbitrary network 2x into a smooth, differentiable latent space and decodes latents back into functional weights. Although Theta is only pretrained with a reconstruction objective, it shows several capabilities out of the box: (i) Embedding, (ii) Reconstruction and refinement, and (iii) Latent optimization. Larger Theta models are better on most tasks, and at equal compute a larger model helps more than more training tokens.",
+    "category": "cs.CL",
+    "link": "https://arxiv.org/abs/2612.25075v1",
+    "topic": "计算机/自然语言处理"
+  },
+  {
+    "id": "http://arxiv.org/abs/2612.25069v1",
+    "title": "AnchorOpt: Structured Runtime Optimization in Agent Harnesses",
+    "published": "2026-12-15T18:36:47Z",
+    "authors": [
+      "Wei Sun",
+      "Tenzin Gyaltsen",
+      "Ruofeng Liu",
+      "Linh Tran"
+    ],
+    "abstract": "Agent harnesses govern consequential runtime decisions around language models, including tool invocation, persistent-state modification, and error recovery. Optimizing these decisions jointly is challenging: intervention placement determines what can be observed and executed, signals and policies must be designed together, and local modifications interact through downstream trajectories. We introduce AnchorOpt, a structured runtime optimization framework that decomposes this coupled runtime-control problem into tractable local decisions within a fixed agent loop. First, backward localization identifies consequential decisions from residual failures, while runtime boundaries constrain observable signals and feasible interventions. Second, the optimizer searches for local policies under available signals and expands the signal representation when search stalls. Third, accepted controllers are installed sequentially, with residuals re-mined and candidates evaluated against the evolving incumbent by their downstream task value. The resulting controllers have explicit runtime activation and execution semantics. Experiments on BFCL Agent Memory and AppWorld demonstrate improvements across multiple host models and environments. We further show that local runtime optimization can complement global prompt optimization, yielding additional gains when composed with GEPA. Finally, we evaluate optimization and deployment costs, cross-host transfer, repeated-execution reliability, and constraint-mitigation trade-offs.",
+    "category": "cs.CL",
+    "link": "https://arxiv.org/abs/2612.25069v1",
+    "topic": "计算机/自然语言处理"
+  },
+  {
+    "id": "http://arxiv.org/abs/2612.25052v1",
+    "title": "Digital personas, human biases: Measuring math-related gender biases and anxiety in LLMs",
+    "published": "2026-12-15T18:29:18Z",
+    "authors": [
+      "Luisa Porzio",
+      "Ali Aghazadeh Ardebili",
+      "Francesco Gariboldi",
+      "Anthony Tricarico",
+      "Massimo Stella"
+    ],
+    "abstract": "Purpose - Large language models (LLMs) can tackle math problems, yet evaluating model accuracy alone overlooks any potential stereotypes conveyed through LLMs' textual responses. Here, we investigate the cross-modal stability of some math-related gender biases in synthetic personas generated by 14 LLMs within the Math Education Digital Shadows framework. Design, methodology, approach - Across male- and female-coded personas, we compare: (i) psychometric responses (AMAS and MSEAQ); (ii) free associations captured via behavioural forma mentis networks; (iii) math-solving accuracy and confidence. A pooled regression compares the gender difference with the difference associated with explicit dislike of mathematics. Findings - Gender differences were limited across psychometric instruments: 6 of 28 model-scale comparisons were nominally significant. Female-coded personas expressed slightly more negative valence towards mathematics than male-coded personas (33.3% versus 30.0%; Cramer's V = 0.035), with no comparable difference for science. Explicit dislike of mathematics was associated with a substantially larger shift in anxiety-related responses than gender (8.6 versus 1.0 points), whereas mathematical accuracy and confidence showed no consistent gender separation. Originality, value - A cross-modal audit asks whether a conclusion survives when the representation changes. These findings show that math-related gender bias is not a fixed feature of LLMs: whether it emerges depends on which model is tested and, crucially, on how its responses are measured.",
+    "category": "cs.CL",
+    "link": "https://arxiv.org/abs/2612.25052v1",
+    "topic": "计算机/自然语言处理"
+  },
+  {
+    "id": "http://arxiv.org/abs/2612.25039v1",
+    "title": "Lossless Is Not a Benchmark Score: An Occurrence Contract and Storage Audit for Agent Memory",
+    "published": "2026-12-15T18:20:59Z",
+    "authors": [
+      "Andrew Ryan"
+    ],
+    "abstract": "A memory plugin inside another agent's harness does not own the transcript: the host replays, retries, merges and restarts it. How can such a plugin show that it loses no message and stores no silent copy? Our answer: against a definition of one message occurrence and an audit of its store against the host's transcript. We give both for LCM-X, our Lossless Context Management (LCM) plugin for Hermes Agent, through v0.30.4. We state the retention half of losslessness as an occurrence contract: each occurrence in the host's transcript is stored, a replay creates none, and doubt favours a marked copy; some cases stay open. Against a stub host, its cases reproduced one known shipped loss: a changed reply without timestamp or message id was not stored. In twelve chats on a real gateway, every final-transcript row had a stored match, but retries, undos and outside deliveries often left visible second copies. A storage audit of v0.30.4 and v0.30.3 printed FAIL on 3 and 2 pairs of rows; a later hand check explained all five, and a log check found a distinct stored match for each of the 932 prompts sent per version in 938 calls. LCM-X's leaderboard rows cannot stand in for that audit: these v0.28.0-era rows ran no compaction and no host ingest path, and test full-text plus vector retrieval over raw messages and a 1,200-character prefix of each session, not LCM. Among reproduced scores, they placed second of 13 on LongMemEval (used in development), led OmniMemEval BEAM by 1.08 and 3.57 points whose uncertainty these data cannot estimate, and placed fifth to eighth on three others; with platform-side answering and scoring and a disclosed local embedder, they placed fourth of 20 and 65th of 89 on two AML Cycle 2 boards. Such scores need care: a text matcher found none of one PersonaMem-v2 category's 509 dev gold turns in the delivered context, and only one is verbatim in the ingested 32k histories.",
+    "category": "cs.CL",
+    "link": "https://arxiv.org/abs/2612.25039v1",
+    "topic": "计算机/自然语言处理"
+  },
+  {
+    "id": "http://arxiv.org/abs/2612.25148v1",
+    "title": "ReSight: Agentic Tracking for Referring Video Object Segmentation",
+    "published": "2026-12-15T18:59:39Z",
+    "authors": [
+      "Ardalan Aryashad",
+      "Parsa Razmara",
+      "Tina Khezresmaeilzadeh",
+      "Sajjad Ghiasvand",
+      "Seyedarmin Azizi"
+    ],
+    "abstract": "Referring video object segmentation aims to segment and follow the object described by a sentence throughout a video. A tracker must preserve the target's identity through motion, disappearance, and interactions with similar objects, since a mistaken association can persist across many frames. We present a training-free agentic framework that equips a multimodal large language model with tools to look, track, and reconsider. The agent combines visual inspection, point-based mask editing, track propagation, and editable written memory to follow the original referring expression. Current predictions and a short visual history inform its decisions, while its notes record observations, uncertainty, and plans for subsequent checks. It can review a corrected mask, reconsider its target choice, mark the target as absent, and choose when to inspect again. The tracker produces a mask for every frame between inspections. During inference, the agent uses only current and past observations, receives no annotations, and cannot revise predictions already emitted. Unlike approaches that select evidence from the complete video before answering, our framework allows the agent to reconsider its track as the video unfolds. We evaluate the framework on ReasonVOS, MeViS, and Long-RVOS. The framework achieves 79.6% J&F on ReasonVOS, 88.1% on MeViS, and 77.1% on Long-RVOS. In a controlled study on a set of ReasonVOS videos with Qwen3-VL-8B, later decisions yield an absolute J&F gain of 7.5 percentage points over propagating the same initial selection without further intervention. This result highlights the value of revisiting target identity and acting on new visual evidence throughout a video.",
+    "category": "cs.AI",
+    "link": "https://arxiv.org/abs/2612.25148v1",
+    "topic": "计算机/人工智能"
+  },
+  {
+    "id": "http://arxiv.org/abs/2612.25144v1",
+    "title": "PokeBot: Physics-Ready Digital Twins from a Phone and a Poke",
+    "published": "2026-12-15T18:59:02Z",
+    "authors": [
+      "Yuze Cai",
+      "Zehao Wen",
+      "Justin Ely",
+      "Tuhin Basu",
+      "Yash Jangir",
+      "Homanga Bharadhwaj"
+    ],
+    "abstract": "Visual reconstruction tools for real2sim recover object shapes, but appearance alone does not uniquely determine interaction physics properties like friction or mass distribution. We introduce PokeBot, a cheap and accessible framework which turns human-driven pokes with force reading and single-phone captures into simulator assets rich in interaction physics that are useful for real2sim2real manipulation. PokeBot provides the missing interaction measurements: a person pushing objects with a US$20 force probe and a phone/tablet with LiDAR depth. Our key insight is that foundation vision models can now recover object geometry and motion from a phone's color video and depth, while humans can choose informative pushes from our strong object interaction intuitions. Together, these enable system identification with a single force sensor, without motion capture, multi-axis force/torque sensors or robots. PokeBot scales to complex environments and objects. Paired with recent advances in monocular agentic scene-reconstruction methods, PokeBot identifies and produces entire structured scenes with sliding and articulated objects, such as a kitchen counter or an office desk. Across 404 held-out pokes on 35 objects and articulated parts, 21 of them in 3 scanned scenes, the fitted twins reduce the interaction motion prediction error on unseen pokes by 58-72% compared with assets whose physics come from VLM guesses. We also demonstrate sim2real transfer of PokeBot assets in 129 real robot rollouts across three different embodiments.",
+    "category": "cs.AI",
+    "link": "https://arxiv.org/abs/2612.25144v1",
+    "topic": "计算机/人工智能"
+  },
+  {
+    "id": "http://arxiv.org/abs/2612.25122v1",
+    "title": "RoboRSIBench: Benchmarking Recursive Self-Improvement in Embodied Agents",
+    "published": "2026-12-15T18:54:04Z",
+    "authors": [
+      "Weiye Hu",
+      "Baijun Chen",
+      "Zhangzheng Tu",
+      "Chen Jing",
+      "Zeming Yang",
+      "Zihuan Peng",
+      "Zanxin Chen",
+      "Yuhao Wang",
+      "Shengfang Zhai",
+      "Zihan Yang",
+      "Jiaheng Zhang",
+      "Mingyu Ding",
+      "Weinan Zhang",
+      "Xiaokang Yang",
+      "Yao Mu"
+    ],
+    "abstract": "Foundation models enable embodied agents to improve through physical interaction by iteratively refining their own code, skills, or memory -- a capability known as recursive self-improvement (RSI). However, rising success rates on a repeatedly practiced task can reflect narrow trajectory memorization rather than generalizable competence. To separate transferable capability growth from single-task overfitting, we introduce RoboRSIBench, a benchmark and evaluation framework for embodied RSI. Built on continuous simulation environments, RoboRSIBench comprises 30 dynamic, time-critical, and mobile manipulation tasks across kitchen, biological laboratory, and supermarket domains, organized into a three-tier skill-dependency directed acyclic graph (DAG) with fine-grained physical verification. Under a two-stage Playground-Exam protocol, agents allocate a 6,000-control-step practice budget with graded reset feedback, freeze updated experience as versioned snapshots, and undergo isolated single-attempt evaluation. By contrasting Zero-Shot, Direct Practice, and DAG Transfer across two representative RSI agents -- EmbodiedEvo and RPent -- RoboRSIBench reveals when autonomous practice produces reusable skills versus brittle specialization. Project page: https://scalelab-evolve.github.io/roborsibench.github.io.",
+    "category": "cs.AI",
+    "link": "https://arxiv.org/abs/2612.25122v1",
+    "topic": "计算机/人工智能"
+  },
+  {
+    "id": "http://arxiv.org/abs/2612.25108v1",
+    "title": "Oblivion-Resistant Continual Model Merging via Streaming Subspace Tracking",
+    "published": "2026-12-15T18:50:03Z",
+    "authors": [
+      "Yuxin Wu",
+      "Hongteng Xu"
+    ],
+    "abstract": "Continual model merging aims to merge multiple task-specific models in a streaming manner, yielding a merged model that achieves strong overall performance across all tasks. However, existing methods often suffer from the task oblivion issue, where the accuracy on early arrivals collapses as later task-specific models are merged. In this study, we propose an oblivion-resistant continual merging method called Streaming Subspace Tracking (SST) to overcome this issue. In a \"Merging-then-Reconstruction\" framework, SST maintains a shared cumulative task vector and task-specific compact state matrices for each parameter matrix. When a new model arrives, SST updates these rank-$r$ subspaces of the cumulative task vector and transforms all previously stored state matrices so that their represented task-specific components remain consistent with the updated shared components, allowing early task vectors to be reconstructed with lower error. Comprehensive experiments show that SST outperforms existing methods consistently and significantly in continual model merging scenarios.",
+    "category": "cs.AI",
+    "link": "https://arxiv.org/abs/2612.25108v1",
+    "topic": "计算机/人工智能"
+  },
+  {
+    "id": "http://arxiv.org/abs/2612.25099v1",
+    "title": "CPGLM: An Agentic Workflow for Drafting Clinical Practice Guidelines with Minimally Important Difference Context",
+    "published": "2026-12-15T18:44:49Z",
+    "authors": [
+      "Xuan Zhong Feng",
+      "Keying Lyu",
+      "Anas H. Alzahrani"
+    ],
+    "abstract": "Clinical practice guidelines require repeated evidence retrieval, screening, appraisal, synthesis, recommendation formulation, and document preparation. Large language models may reduce drafting burden, but unconstrained generation is poorly suited for guideline development because black-box outputs can hallucinate, obscure the link between evidence and recommendations, and make the reasoning behind generated text difficult to verify. To address these problems, we present CPGLM, a model-independent, agentic prototype for rapid clinical practice guideline drafting. CPGLM connects a search guided by population, intervention, comparator and outcomes (PICO) with a guideline generation pipeline that extracts structured trial evidence from the retrieved studies, derives GRADE-style outcome profiles, identifies minimally important difference (MID) and responder threshold context, constructs Evidence-to-Decision records, drafts recommendations, and performs quality review before rendering a guideline. The design separates deterministic clinical logic from language model tasks. Rules determine recommendation strength, outcome grouping, and traceability checks, whereas the language model supports extraction, narrative annotation, recommendation prose, and adversarial review. Across six tasks and eight model configurations, the benchmark reported mean check pass rates of 100% for evidence-to-recommendation consistency and 28.2% for MID use. A separate retrospective audit of 11 archived outputs found that all 16 numeric threshold records linked to decision records, but only five linked to a recommendation. No reference conclusion was available for comparing recommendation direction in those 11 outputs. These results demonstrate the feasibility of an auditable drafting workflow and identify checks that still require expert interpretation.",
+    "category": "cs.AI",
+    "link": "https://arxiv.org/abs/2612.25099v1",
+    "topic": "计算机/人工智能"
+  },
+  {
+    "id": "http://arxiv.org/abs/2612.25088v1",
+    "title": "Computing, or Even Approximating, Planning Width Is Hard, Really",
+    "published": "2026-12-15T18:42:45Z",
+    "authors": [
+      "Andrzej Kaczmarczyk",
+      "Šimon Schierreich"
+    ],
+    "abstract": "Given an instance of a STRIPS planning problem, one can capture its difficulty for width-based search in a single number, its planning width. Recently, Song et al. (ICAPS 2026) showed that deciding whether an instance has width at most $ω$ is PSPACE-complete in general, and coNP-complete for every fixed $ω$. Yet they leave open whether instances closer to practice are easier, and specifically call for identifying islands of computational tractability and for algorithms that approximate width. We answer this call on both fronts. First, we use parameterized complexity to determine how hard computing width is under every combination of natural restrictions, such as bounds on the optimal plan length, the number of goal atoms, and the sizes of preconditions and effects. Second, we study how well width can be approximated. With few exceptions, neither approach overcomes the problem's intractability. In short, computing planning width is hard, really.",
+    "category": "cs.AI",
+    "link": "https://arxiv.org/abs/2612.25088v1",
+    "topic": "计算机/人工智能"
+  },
+  {
+    "id": "http://arxiv.org/abs/2612.25145v1",
+    "title": "MapSplat: Feed-Forward Geometry Beyond Visible Surfaces",
+    "published": "2026-12-15T18:59:02Z",
+    "authors": [
+      "Mehar Khurana",
+      "Nikhil Keetha",
+      "Khiem Vuong",
+      "Marcel Schreiber",
+      "Tarasha Khurana",
+      "Deva Ramanan"
+    ],
+    "abstract": "Multi-view feed-forward networks have revolutionized the field of geometric reconstruction, typically by predicting depth (or point) maps and cameras for each of N input views. These methods are inherently 2.5D in that they are trained to predict only visible surfaces in each input view, with no signal to infer occluded geometry. We introduce MapSplat, an approach for extending feed-forward geometry engines to predict partially-occluded surfaces, or \"2.6D\" reconstructions. Our key insight is that instead of supervising individual 3D point predictions, we can instead predict 3D (Gaussian) primitives that can be differentiably rendered into depth maps and supervised with depth map losses beyond the visible extent. Because our 3D primitives are no longer individually supervised via a 1:1 mapping, they can potentially learn to model occluded geometry. To encourage this behavior, we train our models with rendering losses across N input views and K additional nearby views. From this perspective, differentiable rendering can be seen as a mechanism for \"cheaply\" scaling multi-view geometry predictions from N views into as if it were N+K inputs. In practice, we train MapSplat by adding a lightweight Gaussian prediction head to an existing N-view geometry predictor (MapAnything) and efficiently applying N+K depth rendering losses via splatting. While only requiring a small-scale training on ScanNet++V2, MapSplat achieves a 24% improvement in novel-region depth estimation over existing geometry estimators when evaluated on ScanNet++V2, ETH3D, and TartanAirV2.",
+    "category": "cs.CV",
+    "link": "https://arxiv.org/abs/2612.25145v1",
+    "topic": "计算机/计算机视觉"
+  },
+  {
+    "id": "http://arxiv.org/abs/2612.25140v1",
+    "title": "Tour the World Using Internet Photos",
+    "published": "2026-12-15T18:58:38Z",
+    "authors": [
+      "Laith Tahboub",
+      "Vinayak Gupta",
+      "Hadi Alzayer",
+      "Jia-Bin Huang"
+    ],
+    "abstract": "Rendering smooth flythroughs from a few Internet photos is hard: the photos cover the scene sparsely and vary in lighting, weather, and transient content. Reconstruction methods are faithful to the observed views but require dense view coverage, while generative models produce sharp frames but can hallucinate. We present WorldTour, a method that generates long, camera-controlled videos in the appearance of a chosen reference photo, without per-scene optimization. We fine-tune a pretrained video world model to condition on the reference photo, the supporting photos, and its own generated frames, using both point-cloud projections and a spatial memory. The model takes scene structure from all photos, appearance from the reference, and temporal continuity from the generated frames. To learn these roles, we train on multiview captures, editing the supporting photos to vary lighting, weather, season, and transient objects while keeping the reference and target video unchanged. On MegaScenes, WorldTour produces coherent flythroughs, including full 360-degree orbits. On both the NeRF-OSR and Wild DL3DV datasets, WorldTour achieves favorable results compared with state-of-the-art methods.",
+    "category": "cs.CV",
+    "link": "https://arxiv.org/abs/2612.25140v1",
+    "topic": "计算机/计算机视觉"
+  },
+  {
+    "id": "http://arxiv.org/abs/2612.25137v1",
+    "title": "SELFPro: Single Image to Editable Element-Level Facade Programs",
+    "published": "2026-12-15T18:58:07Z",
+    "authors": [
+      "Jiyeon Han",
+      "Hiroo Maruyama",
+      "Lang Sheng Yun",
+      "Ali Mahdavi-Amiri",
+      "Hao Richard Zhang"
+    ],
+    "abstract": "We present SELFPro, an inverse procedural modeling method that recovers an editable facade program from a single image, capturing both the global layout and the detailed structure of individual elements. Unlike prior approaches limited to predefined assets or restricted parametric forms, SELFPro introduces a hierarchical representation combining facade-level layouts with element-level domain-specific languages (DSLs) for expressive modeling of complex window, balcony, and oriel forms. To recover this representation, SELFPro combines automatic structural type identification with specialized inference schemes for different facade elements, leveraging architectural repetition and symmetry. By associating repeated instances with shared parametric programs, our method enables fine-grained and consistent editing of facade elements alongside global structural modifications. Compared with a prior parametric baseline, our method offers greater expressiveness and improved structure recovery. Against the frontier model GPT-6 Astra Light, SELFPro places facade elements comparably and recovers window pane structure more accurately, while producing programs that need far fewer changes per edit, at about one-ninth the runtime.",
+    "category": "cs.CV",
+    "link": "https://arxiv.org/abs/2612.25137v1",
+    "topic": "计算机/计算机视觉"
+  },
+  {
+    "id": "http://arxiv.org/abs/2612.25136v1",
+    "title": "OSKA: Open-Schema Skeleton Construction for Diverse Animal Anatomy",
+    "published": "2026-12-15T18:57:27Z",
+    "authors": [
+      "Tianye Ding",
+      "Qixing Huang",
+      "Georgios Pavlakos"
+    ],
+    "abstract": "Animal pose estimation typically localizes predefined anatomical landmarks, but the diversity of animal anatomy makes this assumption limiting. Different animals require different landmarks, connections, and skeletal representations. We introduce open-schema skeleton construction, a task in which the anatomical skeleton itself must be inferred from a single image, including which landmarks are applicable, how they connect, where they lie, and whether their locations can be reliably established. We propose OSKA, a training-free agentic framework that leverages the anatomical knowledge of vision-language models (VLMs) to construct image-specific skeletons. Rather than predicting the entire skeleton at once, OSKA first identifies anatomical parts and their connections, then progressively grounds individual landmarks using local visual evidence and previously established structure, withholding coordinates that the image does not support. We further introduce VerteSkel, an expert-adjudicated benchmark spanning 100 vertebrate species across ten body plans. Our experiments reveal that directly prompting a frontier VLM frequently fails to localize anatomical joints, even when their identities are provided. Without a predefined landmark schema, OSKA achieves 58.7% joint coverage, compared with 47.2% for direct prediction using the same VLM and 57.9% for individual annotators scored against the adjudicated reference. With the reference landmark inventory provided, OSKA improves joint coverage from 48.4% to 61.2%. Project website: https://jerrygcding.github.io/oska/",
+    "category": "cs.CV",
+    "link": "https://arxiv.org/abs/2612.25136v1",
+    "topic": "计算机/计算机视觉"
+  },
+  {
+    "id": "http://arxiv.org/abs/2612.25130v1",
+    "title": "KAAN: Kolmogorov-Arnold attention network for medical image segmentation",
+    "published": "2026-12-15T18:56:31Z",
+    "authors": [
+      "Dalia Alzu'bi",
+      "A. Ben Hamza"
+    ],
+    "abstract": "Medical image segmentation remains a fundamental yet challenging task in computer-assisted diagnosis due to the inherent complexity of anatomical structures, variability in imaging modalities, and the presence of noise and artifacts. These challenges are further exacerbated by heterogeneous backgrounds and irregular object boundaries. To address these issues, we propose a novel U-shaped Kolmogorov-Arnold Attention Network (KAAN) architecture that synergistically integrates convolutional feature extraction with attention-guided Kolmogorov-Arnold network (AttenKAN) blocks. Each AttenKAN block is comprised of a global-local attention mechanism that balances local precision with global awareness, and a DualKAN module that captures anisotropic spatial relationships along width and height dimensions, improving segmentation of elongated or irregular structures, in conjunction with a KAN layer that provides a universal function approximation using Bernstein polynomial basis functions, enhancing nonlinear expressiveness. Extensive quantitative and qualitative evaluations across five publicly available datasets encompassing diverse modalities demonstrate that KAAN consistently achieves state-of-the-art performance, outperforming recent baselines, while maintaining computational efficiency.",
+    "category": "cs.CV",
+    "link": "https://arxiv.org/abs/2612.25130v1",
+    "topic": "计算机/计算机视觉"
+  },
+  {
+    "id": "http://arxiv.org/abs/2612.25038v1",
+    "title": "Multi-Agent Zero Trust Framework for Cyber Attacks Detection and Mitigation",
+    "published": "2026-12-15T18:20:46Z",
+    "authors": [
+      "Shovan Roy",
+      "Lopamudra Praharaj",
+      "Maanak Gupta"
+    ],
+    "abstract": "Zero Trust Architecture (ZTA) requires continuous verification of users, devices, and active sessions to enforce least-privilege access. However, most existing access control approaches evaluate trust only at initial authorization, leaving active sessions vulnerable to post-authentication cyber attacks such as device posture drift, credential cloning, insider command injection, and sensor telemetry fabrication. Extending our prior Agentic-ZTA framework, this paper presents a Retrieval-Augmented Generation (RAG) grounded multi-agent architecture for continuous cyber attack detection and autonomous threat mitigation. A central Policy Engine (PE) agent orchestrates specialized core and supporting LLM agents that continuously monitor live session telemetry, retrieve relevant security policies, system logs, and cyber threat intelligence (CTI), and fuse risk assessments through a confidence-weighted trust algorithm to trigger automated containment actions. We evaluate the framework on a five-zone Internet of Battlefield Things (IoBT) coalition testbed across four MITRE ATT&CK-mapped post-authentication attack scenarios. Across 602 evaluation samples, Agentic-ZTA achieves 95.7% overall detection accuracy, 94.9% precision, 97.7% recall, and a 96.2% F1-score with a 6.9% false positive rate, demonstrating reliable, auditable, and autonomous post-authentication defense.",
+    "category": "cs.CR",
+    "link": "https://arxiv.org/abs/2612.25038v1",
+    "topic": "计算机/安全与隐私"
+  },
+  {
+    "id": "http://arxiv.org/abs/2612.24947v1",
+    "title": "Adaptive Agents Under Layered Defenses: A Live Empirical Study of Cyber Attacks, Detection, and Investigation",
+    "published": "2026-12-15T17:33:16Z",
+    "authors": [
+      "Jiandong Jin",
+      "Xiao Han",
+      "Hanlin Jiang",
+      "Ding Li"
+    ],
+    "abstract": "LLM agents can now scan, exploit, and move across networks at machine speed, yet offensive and defensive systems are still evaluated separately. Attack benchmarks test undefended targets, while detection studies replay offline logs or assume full system-call capture. To observe adaptive human-agent attackers and layered enterprise defenses under production container logging, we ran a four-day live exercise on SysField with 36 vetted teams attacking 10 progressively segmented networks under five-layer passive monitoring, spanning 360 environments, 509 captured flags, and 602.2 GiB of aligned logs. Our measurements yield three main findings. First, on offense, closed frontier models did not determine winners: teams using only open-weight models placed 1st and 3rd, and model family explained just 0.02% of score variance. Progress in segmented networks depended instead on how teams organized their agents and whether humans supplied concrete technical hints during long stalls. Second, on defense, five simple host rules detected 94.5% of compromised environments with low false-alarm rates because segmented networks forced repeated, noisy probing, yet those rules missed most individual attack steps. Running host rules in parallel with two calibrated provenance detectors, NODLINK and KnowHow, plus cross-container connection links raised step-level recall to 77.6% and detected all seven compromised targets on an unseen five-zone enterprise network. Third, for post-alert investigation, pruning raw provenance graphs into compact subgraphs that preserve connecting processes lets an LLM reconstruct multi-zone attack paths and uncover unalerted credential theft directly from production container logs.",
+    "category": "cs.CR",
+    "link": "https://arxiv.org/abs/2612.24947v1",
+    "topic": "计算机/安全与隐私"
+  },
+  {
+    "id": "http://arxiv.org/abs/2612.24760v1",
+    "title": "Revisiting Optimal Selfish Mining: Revenue Bounds and Optimal Stationary Policies",
+    "published": "2026-12-15T16:05:27Z",
+    "authors": [
+      "Suhyeon Lee"
+    ],
+    "abstract": "Selfish mining showed that Bitcoin's proof-of-work protocol is not incentive-compatible. Sapirshtein et al. then moved from one profitable attack to the problem of finding a revenue-maximizing policy. This optimal selfish mining problem has an infinite state space, which they approximated with finite truncations. Their two finite models differ only in the reward paid at the truncation boundary. We give counterexamples showing that the upper model can underestimate future rewards. Their proof assumes a finite mean time until the attacker adopts the public chain and starts a new cycle, a condition their model does not impose. We correct the boundary reward and show that every policy in their class with infinite mean cycle length earns zero relative revenue. We bound the gap between the models' optimal average rewards. For each candidate revenue level, both values converge to the infinite-state value as the truncation level increases. The reported upper bounds on optimal revenue remain valid in all cases we reexamine. We certify tighter bounds. We also prove that a deterministic stationary policy attains the optimum. A comparison with classical random-walk stopping problems helps explain why a simple formula for that policy remains difficult to find.",
+    "category": "cs.CR",
+    "link": "https://arxiv.org/abs/2612.24760v1",
+    "topic": "计算机/安全与隐私"
+  },
+  {
+    "id": "http://arxiv.org/abs/2612.24715v1",
+    "title": "Confidence-Routed Cascades From Encoders to Large Language Models for Fast Detection of Unsafe and Jailbreak Prompts",
+    "published": "2026-12-15T15:45:20Z",
+    "authors": [
+      "Abdulazeez Mohammed",
+      "Narin Bilal",
+      "Buse Yaren Kazangirler",
+      "Alimata Olabissi",
+      "Dini Zinatou",
+      "Ammar Mohammed"
+    ],
+    "abstract": "Guardrails for large language model (LLM) chatbots must catch harmful requests and jailbreaks, avoid refusing safe prompts, and add little latency to every request. Lightweight classifiers are fast but brittle under distribution shift, while LLM-based guards are more robust but slow and billed per call. We study a two-stage cascade in which UltraBERT-150M, an encoder fine-tuned on ToxicChat, scores every prompt locally and defers only its least-confident prompts to JEV, a closed decision model served remotely. We formalize the cascade's error, latency, and cost, showing that routing by validation quantiles is invariant to calibration, that the cascade beats a component on a metric exactly when it defers the region where that component errs, and that the deferral budget determines which model sets tail latency. With a 10% validation budget, the cascade sends about 8% of ToxicChat test prompts to JEV and reaches an F1 score of 83.5 (single encoder) and 84.8 (ensemble), significantly above UltraBERT alone (79.8) and matching or exceeding JEV alone (81.0). Random routing with the same number of JEV calls barely changes F1 (79.9), so the gain comes from the confidence signal rather than from consulting JEV. Mean latency falls from 256.7 to 38.7 ms per prompt, a 6.6-fold reduction. On 1,097 JailbreakBench attack prompts from five attack methods, the encoder detects only 61.3%, but 43% are deferred without retuning and detection rises to 83.2-85.9%. Out of domain, JEV alone remains more accurate; the remaining misses are confident encoder errors on adversarial-suffix attacks.",
+    "category": "cs.CR",
+    "link": "https://arxiv.org/abs/2612.24715v1",
+    "topic": "计算机/安全与隐私"
+  },
+  {
+    "id": "http://arxiv.org/abs/2612.24681v1",
+    "title": "A Blockchain-Based Confidentiality-Preserving Electronic Voting System, with Negligible-Knowledge Verification",
+    "published": "2026-12-15T15:32:46Z",
+    "authors": [
+      "Brian Yim Tam",
+      "Talgar Bayan",
+      "Richard Banach"
+    ],
+    "abstract": "Electronic voting systems face critical security challenges, including ballot privacy, coercion resistance, and trust centralisation. Existing blockchain-based voting approaches typically sacrifice privacy for transparency or suffer from scalability limitations that prevent practical deployment. This paper presents a blockchain-based electronic voting system that combines homomorphic encryption with a negligible- knowledge verification technique to address these limitations. The system uses the Paillier cryptosystem for privacy-preserving vote tallying and smart contracts to eliminate centralised authorities. Voters authenticate using electronic ID credentials and can submit multiple votes to prevent coercion, with only the final vote counted. Universal verification of election results without revealing individual ballot contents is achieved using a negligible-knowledge verification technique. We implemented a working prototype on the Ethereum blockchain and evaluated its performance. Vote encryption requires 35 milliseconds per ballot, while homomorphic tallying scales linearly with vote count, processing 100,000 votes in under one second. The system satisfies core e-voting requirements: voter authentication, ballot privacy, individual and universal verifiability, and trustless operation. The approach represents a significant improvement over existing blockchain voting systems by maintaining both privacy and verifiability while providing practical performance for large-scale elections.",
+    "category": "cs.CR",
+    "link": "https://arxiv.org/abs/2612.24681v1",
+    "topic": "计算机/安全与隐私"
+  },
+  {
+    "id": "http://arxiv.org/abs/2612.24620v1",
+    "title": "An ECG-based Biometric Authentication System using Deep Learning",
+    "published": "2026-12-15T15:00:29Z",
+    "authors": [
+      "Peter Paul Oketta",
+      "Michael Ssengendo",
+      "Sudi Murindanyi",
+      "Jan Mikelson",
+      "Andrew Katumba"
+    ],
+    "abstract": "Biometric authentication systems are critical for safeguarding sensitive user data and securing access to applications. However, widely used modalities such as fingerprints and facial recognition are highly vulnerable to spoofing because these traits can be easily replicated, and they often lack robust liveness detection. Electrocardiogram (ECG) biometrics are a promising alternative, offering inherent liveness detection, resistance to spoofing, universality, collectability, uniqueness, and permanence. Although previous research has achieved high accuracies on public datasets and wearable data, a gap remains in practical deployment in everyday biometric scenarios. This study bridges this gap with an end-to-end ECG-based biometric authentication system for mobile applications, using a wearable ECG device and deep learning. A Hierarchical Long Short-Term Memory (HLSTM) model trained on 3-minute ECG recordings from 60 individuals achieved an accuracy of 97% on our training dataset. On volunteer data, the system had a false acceptance rate (FAR) and false rejection rate (FRR) of 18% each for single-segment predictions at our best-performing threshold. To enhance reliability, we implemented a confidence system in our mobile application that votes across multiple segments, resulting in an improved FRR of 4.167% (1 in 24) and FAR of 6.667% (1 in 15) during real-world testing. Our findings validate the feasibility and reliability of wearable ECG-based biometric authentication and pave the way for its adoption as a secure and robust solution.",
+    "category": "cs.CR",
+    "link": "https://arxiv.org/abs/2612.24620v1",
+    "topic": "计算机/安全与隐私"
+  },
+  {
+    "id": "http://arxiv.org/abs/2612.24596v1",
+    "title": "ZK-HMC: Certifying Sequential Circuit Safety in Zero Knowledge",
+    "published": "2026-12-15T14:47:16Z",
+    "authors": [
+      "Sirui Shen",
+      "Emily Yu",
+      "Chenglu Jin"
+    ],
+    "abstract": "Sequential model checking provides unbounded safety guarantees for stateful hardware, yet existing privacy-preserving hardware verification frameworks do not support such guarantees for gate-level design. In this paper, we present ZK-HMC, a privacy-preserving framework for certifying the unbounded safety of sequential circuits without revealing their proprietary transition logic. Building on secret-formula property checking, our framework extends zero-knowledge hardware verification from combinational equivalence checking to sequential model checking. ZK-HMC establishes safety by verifying public invariants against the committed private transition relation. Specifically, the protocol validates the invariant certificate by checking three UNSAT obligations corresponding to initialization, inductiveness, and safety. Turning this formulation into a complete privacy-preserving verification framework requires addressing three key challenges: binding witness circuits to the committed design, providing additional functional assurance, and reducing the cost of zero-knowledge refutation checking. We first propose a hierarchical zero-knowledge read-only memory (ZK-ROM) that binds refutations over reduced witness circuits to the complete committed design. For additional functional assurance, we develop ZK-Sim, a zero-knowledge satisfiability-checking protocol that supports simulation of the same committed circuit under multiple verifier-selected inputs. Finally, to improve efficiency, we optimize the VOLE-based zero-knowledge refutation proof by reducing private ZK-ROM reads from three to two per resolution step, lowering the commitment and memory-consistency checking overhead. We implement ZK-HMC and evaluate it on selected HWMCC'25 benchmarks. The results demonstrate the feasibility of ZK-HMC on sequential hardware designs, including circuits with up to 43,270 AND gates.",
+    "category": "cs.CR",
+    "link": "https://arxiv.org/abs/2612.24596v1",
+    "topic": "计算机/安全与隐私"
+  },
+  {
+    "id": "http://arxiv.org/abs/2612.24592v1",
+    "title": "Securing Private 5G: Subscriber-Attributed Threat Detection and Response in Public Network Integrated Non-Public Networks",
+    "published": "2026-12-15T14:45:51Z",
+    "authors": [
+      "Rahul",
+      "Ayush Kant",
+      "Chandan Mishra",
+      "Manjesh K. Hanawal"
+    ],
+    "abstract": "Security in private 5G networks is a challenge, as enterprises may lack the tools that public network operators use to monitor and respond to attacks. In 5G networks, user traffic is GTP-U-tunneled and a UE's address identifies a subscriber only for a single PDU session, and payloads are encrypted. This makes it hard to associate a UE with any attack. We present KAVACH, that acts as a plug and play in the 5G core. It meters flows inside the UPF's network namespace after decapsulation, attributes every flow to an IMSI by querying the operator's NEF and BSF as an authenticated application function. Four metadata-only detectors are fused into a single alert, and a ReAct agent proposes throttles and blocks that a policy, held outside the model, must approve before they are applied and verified on the UPF. We evaluate KAVACH on a core operated by another team, with an srsRAN gNB and commercial Android handsets, over seven weeks of operation. Over 10.6 days of the final configuration, 96.4\\% of the probe's 120,248 flows were attributed to an IMSI. Replaying 298,751 logged flows through the deployed build, the pipeline flagged 96.4\\% of the flows in eight real port scans launched from handsets, alerting within the first 25 probes of each scan, with a false-positive rate of 0.92\\% on 104,257 benign handset flows. In a virtual-interface benchmark on the same host, the native meter lost no packets up to 511\\,kpps, a rate at which a tshark-based probe lost 97\\%.",
+    "category": "cs.CR",
+    "link": "https://arxiv.org/abs/2612.24592v1",
+    "topic": "计算机/安全与隐私"
+  },
+  {
+    "id": "http://arxiv.org/abs/2612.24976v1",
+    "title": "Beyond Stateless Composition: Disentangling Interface Compliance and Stateful Transfer in Cyclic Control Code Generation",
+    "published": "2026-12-15T17:48:49Z",
+    "authors": [
+      "Wei Zhang",
+      "Jian Yang",
+      "Mu Li",
+      "Yuanbo Wang",
+      "Aishan Liu",
+      "Xianglong Liu",
+      "Libo Qin",
+      "Yihang Lou",
+      "Yan Bai"
+    ],
+    "abstract": "Programmable logic controllers execute deterministic 10 ms scan loops in which persistent state latches carry physical interlocks, retry counters, and safety lockouts across cycles. Evaluating 29 model, post-training, and serving configurations over 1,150 Structured Text tasks and 743,687 native scan cycles uncovers two measurement illusions in executable code benchmarks. First, rigid entry-symbol matching masks intact stateful logic behind zero-score compile failures: binding the harness caller to the declared block symbol lifts GLM-5.3-FP8 from 47.3% to 97.3% and Kimi-K2.7-Code from 0.7% to 74.0% on stateful fault recovery at zero code edits. Second, matched full-parameter 7B post-training via execution-reward policy optimization and privileged-reference self-distillation exposes a stark compositional mirage: PLC-RL surges from 66.8% to 91.0% across 1,000 tasks composing 55 unseen primitive pairs, yet stalls at 2.8% on 150 stateful recovery tasks due to cross-scan latch resets and premature lockout exits. Naive task-count pooling still ranks PLC-RL at 79.5% above Qwen3.8-27B at 77.5%, obscuring an 82.6% versus 2.8% stateful gap.",
+    "category": "cs.SE",
+    "link": "https://arxiv.org/abs/2612.24976v1",
+    "topic": "计算机/软件工程"
+  },
+  {
+    "id": "http://arxiv.org/abs/2612.24854v1",
+    "title": "Some Rude Prompts Beat Polite Ones After Retries in Multilingual Code Generation and Repair",
+    "published": "2026-12-15T16:43:31Z",
+    "authors": [
+      "Saman Sarker Joy",
+      "Cleo Sarker"
+    ],
+    "abstract": "We test how prompt tone affects code generation and repair on 250 Mostly Basic Python Problems (MBPP). MBPP-SA-Tone gives each task eight phrasings in Bengali, Hindi, Nepali and Urdu. Five models see one example and have up to ten attempts to pass the full test suite. By attempt ten, polite requests led blunt or hostile requests by 1.14 percentage points on average. The politest request led the rudest by 5.8 points for Qwen3 in Urdu. The rudest finished ahead in four of five Hindi comparisons. Hindi GLM-4.6 tied on the first attempt and finished at 94.8% with the rudest request and 90.4% with the politest. Retries also narrowed some gaps. Mistral Nemotron's 6.4-point first-attempt advantage for the politest request in Nepali fell to 4.0 points.",
+    "category": "cs.SE",
+    "link": "https://arxiv.org/abs/2612.24854v1",
+    "topic": "计算机/软件工程"
+  },
+  {
+    "id": "http://arxiv.org/abs/2612.24852v1",
+    "title": "FIWARE-Based Internet of Robotic Things (IoRT) Platform for Secure, Scalable, and Remote Clinical Monitoring of Neurodegenerative Patients",
+    "published": "2026-12-15T16:42:57Z",
+    "authors": [
+      "Ivana Ragusa",
+      "Pasquale Vitale",
+      "Lorenzo Rettori",
+      "Laura Fiorini",
+      "Antonio Ferritto",
+      "Stefania D'Agostini",
+      "Manuele Bonaccorsi",
+      "Erika Rovini",
+      "Filippo Cavallo"
+    ],
+    "abstract": "The increasing prevalence of neurodegenerative diseases and the aging population demand innovative solutions for continuous patient monitoring and remote healthcare. This paper presents a FIWARE-based Internet of Robotic Things (IoRT) platform designed to enhance real-time patient monitoring, system interoperability, and data security. The proposed architecture integrates wearable sensors, telepresence robotics, and gesture recognition technologies within a modular, scalable, and privacy-preserving framework. The system leverages edge computing and event-driven communication to minimize latency, optimize bandwidth usage, and ensure efficient data exchange across heterogeneous medical devices. A series of virtual simulations replicating real-world healthcare scenarios were conducted to evaluate system performance, measuring key indicators such as latency, data retrieval efficiency, and scalability under stress conditions. Results demonstrate the platform's ability to support real-time monitoring with low latency and high reliability; however, performance degradation was observed under extreme workloads, indicating the need for further optimization. Future work will focus on enhancing scalability, integrating AI-driven predictive analytics, and deploying the platform in assisted living environments to validate its long-term usability and clinical impact. Keywords-FIWARE, Internet of Robotic Things (IoRT), remote monitoring, real-time systems, telemedicine, neurodegenerative diseases.",
+    "category": "cs.SE",
+    "link": "https://arxiv.org/abs/2612.24852v1",
+    "topic": "计算机/软件工程"
+  },
+  {
+    "id": "http://arxiv.org/abs/2612.24719v1",
+    "title": "Lean Mean Tracing Machines: Continuous Validation of the Confidential Consortium Framework",
+    "published": "2026-12-15T15:46:00Z",
+    "authors": [
+      "Heidi Howard",
+      "Chris Jensen",
+      "Amaury Chamayou",
+      "Edward Ashton"
+    ],
+    "abstract": "Distributed systems are notoriously difficult to design and implement correctly because they require careful reasoning about concurrency, partial failures, and asynchronous communication. The Confidential Consortium Framework (CCF), an open-source platform for developing trustworthy and reliable cloud applications, is no exception to these challenges. This paper reports our experience applying smart casual verification, which combines formal specification and mechanized proofs with automated testing, to build confidence in the correctness of CCF's design and implementation. Our approach uses specifications in Lean, AI agents to construct machine-checked proofs of protocol properties, and trace validation connecting the specifications to the production code. Traditionally, formal methods have required substantial time and domain expertise, rendering them infeasible for many existing production distributed systems. In contrast, we have found that we can efficiently model CCF's distributed protocols such that agents are able to prove their correctness with relative ease: proof generation takes just a couple of hours and proof repair takes minutes. We have integrated our approach into CCF's continuous integration (CI) pipeline, where trace validation continuously enforces that the implementation remains aligned with specifications and that any substantive changes are accurately reflected in verified properties before they can be merged. This effort uncovered seven implementation bugs not found by our earlier verification efforts.",
+    "category": "cs.SE",
+    "link": "https://arxiv.org/abs/2612.24719v1",
+    "topic": "计算机/软件工程"
+  },
+  {
+    "id": "http://arxiv.org/abs/2612.24519v1",
+    "title": "Reasoning Length, Calculation Errors and Condition Dilution on WindBench",
+    "published": "2026-12-15T14:08:06Z",
+    "authors": [
+      "Hailong Qu",
+      "Xinzhuo Li",
+      "Feng Wang",
+      "Zhengyang Zhang",
+      "Zhaolin Gu",
+      "Zhongke Qu"
+    ],
+    "abstract": "Evaluations of large language models (LLMs) in wind energy have focused primarily on domain knowledge and document retrieval, leaving multistep numerical calculation without a unified closed-book benchmark with independently verifiable results. How attention allocated to numerical conditions specified in an engineering problem evolves over a long reasoning trace also remains unclear. Here, WindBench was developed to assess whether LLMs can apply multiple given parameters across multistep wind energy calculations. The benchmark comprises 1,000 items spanning 10 wind energy subdomains, including 875 multistep calculation items supplied with prescribed operating parameters and independently recomputed reference values. Responses are required in specified units and graded against prespecified relative tolerances. Across 7 frontier models and 3 small open-source models, accuracy generally decreased as the number of given numerical conditions increased, and 5 frontier models with extended reasoning traces generated longer outputs on incorrect attempts than on correct ones. When 248 Qwen3-8B reasoning traces were replayed, attention to the numerical values in the prompt declined progressively along the trace: the median ratio of attention per condition token in the final 1,000 tokens to that in the first 1,000 tokens was 8.55%. Across 60 traces analysed for numerical repetition, mean total attention directed to earlier copies of a value written in the trace was 18.4 times that directed to the original value in the prompt. This progressive decline in attention to the original prompt conditions is termed condition dilution, for which an asymptotic inverse-context-length upper bound on softmax attention is derived under bounded attention scores. Together, the theoretical bound and trace-replay measurements provide a testable hypothesis for error propagation in long engineering calculations.",
+    "category": "cs.SE",
+    "link": "https://arxiv.org/abs/2612.24519v1",
+    "topic": "计算机/软件工程"
+  },
+  {
+    "id": "http://arxiv.org/abs/2612.24511v1",
+    "title": "Less Is More: Modern General Agent Paradigm",
+    "published": "2026-12-15T13:59:13Z",
+    "authors": [
+      "Zhai Wenjia"
+    ],
+    "abstract": "Less is more. A modern general agent, we argue, owes its reliability not to a stronger model but to \\emph{stronger constraint mechanisms and more restrained design}: one model loop, one tool-dispatch path, default-deny permissions, explicit budgets, durable state, and the discipline to defer---or delete---everything that cannot yet be kept correct. We ground that thesis in a retrospective over the full development history of two real repositories: a multi-user agent runtime (3{,}242 commits, 386 pull requests, $\\approx$174k lines of Python) and a model gateway it depends on (187 commits, 45 pull requests, $\\approx$48k lines of Go), with pull-request activity from 2026-10-15 to 2026-12-15. Mining commits, pull-request motivations, specification documents, and an engineering-requirements ledger, we (i)~define the \\emph{minimal agent} as an agent loop plus tool-calling capability, layering the rest of the runtime by when it must arrive (before the first real user vs.\\ deferrable) with the cost of each deferral; (ii)~extract an ordering methodology grounded in \\emph{irreversibility~$\\times$~recovery cost~$\\times$~dependency} and validate it phase-by-phase against the actual timeline; (iii)~recast two dozen documented defects as twelve \\emph{invariants} with symptoms, fixes, and transferable prevention mechanisms; and (iv)~publish the final capability set with an honest implemented/planned/not-built partition. We further distill the project's quality process---numbered requirement ledger, contract-guard tests, mutation-based self-verification, and multi-round independent review ---into a replicable methodology with its measured cost. Throughout the record, model-facing work is a thin minority: the changes that mattered were constraints added and surface removed. All claims are traced to commits, PRs, or file:line evidence.",
+    "category": "cs.SE",
+    "link": "https://arxiv.org/abs/2612.24511v1",
+    "topic": "计算机/软件工程"
+  },
+  {
+    "id": "http://arxiv.org/abs/2612.24509v1",
+    "title": "Explicit Context-Driven Development: From Vibe Coding to Verifiable Workflows in AI-Augmented Software Engineering",
+    "published": "2026-12-15T13:58:48Z",
+    "authors": [
+      "Murat Karakaya"
+    ],
+    "abstract": "AI-assisted programming can accelerate delivery, but informal \"vibe coding\" with large language models (LLMs) often leads to context loss, architectural drift, and weak traceability. We propose Explicit Context-Driven Development (ECDD), a reusable, artifact-centric methodology that externalizes prompts and project state into version-controlled files. ECDD combines (i) Prompt-Driven AI Governance, (ii) Auditable Task \\& State Management, and (iii) a five-phase workflow (Define, Plan, Elaborate, Scope, Implement) that produces reviewable artifacts (e.g., \\texttt{project\\_definition.md}, work packages, and append-only logs) and tool-scoped instructions (e.g., \\texttt{copilot-instructions.md}). By making intermediate decisions explicit, diffable, and reusable, ECDD aims to reduce context drift and strengthen auditability across planning, specification, and implementation.",
+    "category": "cs.SE",
+    "link": "https://arxiv.org/abs/2612.24509v1",
+    "topic": "计算机/软件工程"
+  },
+  {
+    "id": "http://arxiv.org/abs/2612.24412v1",
+    "title": "Creators, Turtles and Puppeteers: Three Axes of Runtime Reflection for Simpler, Safer Computing",
+    "published": "2026-12-15T12:54:00Z",
+    "authors": [
+      "François-René Rideau"
+    ],
+    "abstract": "Orthogonal persistence, migration of running processes across machines and processor architectures, live reoptimization, dynamic software upgrades and security based on fine-grained capabilities---these features have each been separately achieved before through heroic engineering. I argue that a reflective architecture can automatically provide all these features together to every program, thereby significantly simplifying software development. To describe this architecture, I distinguish three well-defined axes of reflection often conflated under the prefix \"meta\": evaluation stages (ante/post: what prepares a computation), implementation layers (hypo/hyper: what implements it), and control planes (back/front: who controls it). I introduce a general concept of migration, wherein a back-computation changes its front-computation's hypo-computation while preserving observable behavior. Not only can back-computations and migration provide the features listed above, but they can also enable a much safer division of authority between components than libraries do, improve performance and flexibility compared to service-oriented architecture, and empower users to adapt and control their own computations in ways unforeseen by the original programmers. I outline formal concepts of observability and faithful implementation on which the system's soundness rests, and explain why AI-generated code checked with formal methods makes such systems newly affordable, and newly necessary. Finally, I propose Bagatelle, a deliberately minimal prototype, to answer the question: can a computation be interrupted at an arbitrary point under one implementation and resumed under a very different one, with mechanically checked guarantees? Join me in building it to find out.",
+    "category": "cs.SE",
+    "link": "https://arxiv.org/abs/2612.24412v1",
+    "topic": "计算机/软件工程"
+  },
+  {
+    "id": "http://arxiv.org/abs/2612.25081v1",
+    "title": "Sampling independent sets on random regular graphs throughout non-reconstruction",
+    "published": "2026-12-15T18:40:52Z",
+    "authors": [
+      "Andreas Galanis",
+      "Xusheng Zhang"
+    ],
+    "abstract": "We develop a sampling algorithm for independent sets on random regular graphs that reaches the density attained by the best known search algorithms. Our starting point is our recent sampling algorithm for colourings, which builds the graph one edge at a time and updates the configuration locally. While the approach extends naturally to other CSPs with uniform marginals, for general models such as independent sets the marginals can change substantially as edges are added, making the local updates much harder to control. Here we generalise the approach to sampling on random regular graphs for models with non-uniform marginals. The key idea is to homogenise the edge insertions via a completion measure that averages the hard-core weights over the possible regular completions of the current partial graph. This keeps local marginals approximately stable throughout the insertion process, allowing us to adapt the local resampling used for colourings. The main new difficulty is that the completion measure introduces dependencies between the resampling neighbourhoods, requiring significantly more delicate estimates in the underlying planted arguments. We hence obtain a sampling algorithm for the hard-core model on the random $d$-regular graph with TV error $n^{-ω(1)}$ in expected time $n^{3/2+o_d(1)}$. The algorithm applies at every $λ$ for which the hard-core model on the $d$-regular tree is non-reconstructible; this covers in particular all $λ<\\frac{(\\log d)^2}{2\\log_2\\log d}$ (modulo lower order terms), extending the previous sampling range $λ=O(\\frac{1}{\\sqrt{d}})$ and reaching average independent-set density $\\frac{\\log d}{d}$. As a further application of our general theorem, we also obtain a sampling algorithm for $q$-colourings on random $d$-regular graphs for sufficiently large $d$ when $q\\geq d/\\log d$.",
+    "category": "cs.DS",
+    "link": "https://arxiv.org/abs/2612.25081v1",
+    "topic": "计算机/数据科学"
+  },
+  {
+    "id": "http://arxiv.org/abs/2612.25051v1",
+    "title": "External-Memory BFS, Shortest Paths, and DFS in Near-Optimal I/Os",
+    "published": "2026-12-15T18:29:09Z",
+    "authors": [
+      "Laxman Dhulipala",
+      "Jeff Giliberti",
+      "Haohong Li"
+    ],
+    "abstract": "In the external-memory model with block size $B$, scanning an undirected graph with $n$ vertices and $m$ edges takes $Θ(1+N/B)$ I/Os, where $N=n+2m$. For over two decades, the best known bounds for breadth-first search (BFS), single-source shortest paths (SSSP), and depth-first search (DFS) on general undirected graphs remained polynomially far from scanning, exceeding $Θ(1+N/B)$ on sparse graphs by a factor of $Ω(\\sqrt{B})$ for BFS and SSSP and $Ω(B)$ for DFS. In this paper, we give deterministic algorithms that solve all three problems within a polylogarithmic factor of the scan lower bound, using $O(B)$ internal memory and $O(N)$ disk space. In particular, we show how to solve BFS and exact SSSP with nonnegative edge lengths of polynomial aspect ratio in $O(\\log^3 N\\cdot(1+N/B))$ worst-case I/Os, and construct a DFS forest in $\\widetilde{O}(1+N/B)$ worst-case I/Os.",
+    "category": "cs.DS",
+    "link": "https://arxiv.org/abs/2612.25051v1",
+    "topic": "计算机/数据科学"
+  },
+  {
+    "id": "http://arxiv.org/abs/2612.24968v1",
+    "title": "Optimal 2-Competitive Online Exploration of Unicyclic Graphs",
+    "published": "2026-12-15T17:45:15Z",
+    "authors": [
+      "Robin Fritsch"
+    ],
+    "abstract": "This paper studies the online graph exploration problem, in which an explorer must visit all vertices of an initially unknown graph while aiming to minimize the total traversal cost. The explorer starts and finishes at a designated start vertex, and edges become visible to the explorer when it visits one of its endpoints. For unicyclic graphs, i.e., graphs that contain exactly one cycle, we prove the 2-competitiveness of an exploration algorithm. This improves upon the previously best-known upper bound of 2.5 and closes the gap to the known lower bound of 2.",
+    "category": "cs.DS",
+    "link": "https://arxiv.org/abs/2612.24968v1",
+    "topic": "计算机/数据科学"
+  },
+  {
+    "id": "http://arxiv.org/abs/2612.24935v1",
+    "title": "Inapproximability of minmax regret optimization problems with interval costs",
+    "published": "2026-12-15T17:26:47Z",
+    "authors": [
+      "Adam Kasperski",
+      "Pawel Zielinski"
+    ],
+    "abstract": "Many polynomially solvable optimization problems become strongly NP-hard under the minmax regret criterion with interval costs. Nevertheless, they admit a simple 2-approximation algorithm based on the midpoint scenario. In this paper, we establish approximation lower bounds for three fundamental minmax regret optimization problems. Assuming the Unique Games Conjecture, we show that the minmax regret linear programming and assignment problems are hard to approximate within factors smaller than $(12+2\\sqrt{2})/(13+\\sqrt{2})$ and $4/3$, respectively. We also prove that computing an optimal minmax regret solution to a linear program is strongly NP-hard, even when all cost intervals are either $[0,0]$ or $[0,1]$. Finally, we establish an unconditional NP-hardness of approximation result with a factor of $1.00256937$ for the minmax regret spanning tree problem, even when all edge costs belong to the same interval $[0,1]$, which improves the best previously known bound.",
+    "category": "cs.DS",
+    "link": "https://arxiv.org/abs/2612.24935v1",
+    "topic": "计算机/数据科学"
+  },
+  {
+    "id": "http://arxiv.org/abs/2612.24914v1",
+    "title": "Probing the Symmetries of Strongly Regular Graphs and a Resolution of Two Conjectures of Babai",
+    "published": "2026-12-15T17:18:29Z",
+    "authors": [
+      "Rana Dbouk",
+      "Joe Germany",
+      "Amer E. Mouawad",
+      "Sara Najem"
+    ],
+    "abstract": "We give a proof of two longstanding conjectures of Babai concerning the automorphism groups of strongly regular graphs. We prove that the automorphism group of every nontrivial, nongraphic strongly regular graph on $n$ vertices admits a base of size $O(\\log n)$ and hence has order at most $2^{O((\\log n)^2)}$. Symplectic graphs attain both bounds in order of magnitude. We further show that $O(\\log n)$-dimensional Weisfeiler-Leman refinement identifies every strongly regular graph, including the triangular graphs, the square lattice graphs, and their complements. As a consequence, we obtain a purely combinatorial deterministic isomorphism test running in time $n^{O(\\log n)}$. Our approach for nontrivial, nongraphic strongly regular graphs is to distinguish every vertex by its relation to a small set of prescribed vertices. Motivated by the probes of Germany et al. (arXiv:2611.12653), we count walks subject to restrictions on their intermediate vertices. The main difficulty is to show that a single set of $O(\\log n)$ prescribed vertices suffices, even though the restrictions needed to distinguish different pairs of vertices may vary. The logarithmic bound on Weisfeiler-Leman dimension is sharp even for rigid graphs. For every sufficiently large $m$, we construct a family of pairwise nonisomorphic rigid strongly regular graphs on $n=2^{2m}$ vertices with the same parameters, each having Weisfeiler-Leman dimension $(1/4+o(1))\\log_2 n$. Nevertheless, isomorphism within this family reduces in polynomial time to solving linear equations over $\\mathbb F_2$. Finally, we answer Problem 7.1 of Babai's \"On the automorphism groups of strongly regular graphs II\" in the negative by constructing $2$-closed elementary abelian permutation groups of degree $n$ and order $\\exp(Θ(n^{1/4}\\log n))$ in which every nonidentity element fixes at most $O(n^{3/4}\\log n)$ points.",
+    "category": "cs.DS",
+    "link": "https://arxiv.org/abs/2612.24914v1",
+    "topic": "计算机/数据科学"
+  },
+  {
+    "id": "http://arxiv.org/abs/2612.24912v1",
+    "title": "Computing thin flows in dynamic equilibria via linear exchange markets",
+    "published": "2026-12-15T17:18:21Z",
+    "authors": [
+      "Roberto Cominetti",
+      "José Correa",
+      "Andrés Cristi",
+      "Neil Olver",
+      "Tim Oosterwijk",
+      "Laura Vargas Koch"
+    ],
+    "abstract": "In the fluid queueing model of dynamic traffic, an equilibrium (where each user's chosen route is quickest, given the queueing delays induced by the overall flow) evolves in a sequence of linear phases. In each phase, the direction of the equilibrium is the solution of a thin flow with resetting, so computing equilibria reduces to repeatedly computing thin flows. This note describes a strongly polynomial algorithm for computing a thin flow with resetting via a (simple in hindsight) reduction to linear exchange markets. The reduction was obtained by Fable 5.2 and Astra 6.2.",
+    "category": "cs.DS",
+    "link": "https://arxiv.org/abs/2612.24912v1",
+    "topic": "计算机/数据科学"
+  },
+  {
+    "id": "http://arxiv.org/abs/2612.24779v1",
+    "title": "Class Symmetry in Multidimensional Matching: Complexity and Approximability",
+    "published": "2026-12-15T16:13:37Z",
+    "authors": [
+      "Zhi-Long Chen",
+      "Nicholas G. Hall"
+    ],
+    "abstract": "Multidimensional matching problems partition the items of several classes into tuples with one item from each class. We study five such problems, arising in scheduling, vehicle platooning, repeated assignment, selective assembly, and risk aggregation: numerical three-dimensional matching, numerical matching with $k$ classes, job rotation scheduling, scheduling with bag constraints, and three-dimensional matching with its graph version, triangle packing. An instance is class-symmetric if all classes carry the same multiset of data. The general versions of these problems are intractable, whereas the complexity of their class-symmetric versions was open or only partly known. We show that class symmetry alone makes none of them easier. We prove that numerical three-dimensional matching remains strongly NP-complete with three identical classes, which settles an open problem, and that the same holds with $k$ identical classes for every fixed $k\\in\\{4,6,8,12,16,\\ldots\\}$. We also prove that job rotation with time-invariant risks is strongly NP-hard for three periods, as conjectured by Kovalev, Chalamon, and Collignon, and hence so is scheduling with three identical bags. Three-dimensional matching and triangle packing stay NP-complete when one bounded-degree graph governs all pairs of classes. Their maximum-cardinality versions, and that of symmetric numerical three-dimensional matching, are APX-complete. For job rotation and bag-constrained scheduling, a known efficient polynomial-time approximation scheme applies, and we show that no fully polynomial one exists unless $\\mathrm{P}=\\mathrm{NP}$. As a by-product, 3-Partition remains strongly NP-complete when its input is three copies of one multiset. Finally, we collect known and new special cases in which class symmetry does make a problem easier to solve.",
+    "category": "cs.DS",
+    "link": "https://arxiv.org/abs/2612.24779v1",
+    "topic": "计算机/数据科学"
+  },
+  {
+    "id": "http://arxiv.org/abs/2612.24697v1",
+    "title": "Query Complexity and Noise Sensitivity Share a Threshold in the Binary Perceptron",
+    "published": "2026-12-15T15:37:47Z",
+    "authors": [
+      "Dong Zhang",
+      "Hao Sun"
+    ],
+    "abstract": "We prove that two tasks for the Gaussian binary perceptron have the same load threshold. The first is to find a solution using $o(N^2)$ adaptive exact linear measurements. The second is to select a solution that remains predictable whenever the noise level vanishes. Given a noisy copy of the matrix, the predictor must recover all but a small fixed fraction of the selected signs. We require high probability of success in both tasks. Even with unlimited computation, the common threshold is the regular capacity (about $0.7624$) derived in our companion paper (arXiv:2612.20896). A solution is a vector of $N$ signs satisfying $M$ homogeneous linear inequalities with independent standard Gaussian coefficients. At fixed positive loads $M/N$ below the threshold, the optimal cost is $M\\log^*N+O(N)$ scalar measurements or $2\\log^*N+O(1)$ matrix-vector products, where $\\log^*$ is the iterated logarithm. For each fixed positive error tolerance, a single polynomial-time solver attains both bounds with a fixed positive margin and remains predictable under vanishing noise. Between the regular and storage capacities, finding a solution requires a constant fraction of the queries needed to read the matrix. Even if the solver sees the entire matrix, prediction undergoes a sharp transition at noise level $1/N$. Write $δ$ for one minus the entrywise correlation. For any sufficiently small fixed error tolerance, the optimal joint probability of solving and predicting tends to one when $Nδ\\to0$, stays bounded away from zero and one when $Nδ$ tends to a positive constant, and decays as $\\exp[-Θ(Nδ)]$ when $Nδ\\to\\infty$. This transition persists even if the predictor can make $βMN$ adaptive exact linear measurements before seeing the noisy copy, for any sufficiently small fixed $β>0$.",
+    "category": "cs.DS",
+    "link": "https://arxiv.org/abs/2612.24697v1",
+    "topic": "计算机/数据科学"
+  },
+  {
+    "id": "http://arxiv.org/abs/2612.24987v1",
+    "title": "Don't Open the Box: Evolving Matter in Latent Space with Self-Consistent Electro-Atomic World Models",
+    "published": "2026-12-15T17:53:25Z",
+    "authors": [
+      "Xin Chen"
+    ],
+    "abstract": "Conventional atomistic simulations repeatedly \"open the box\": each femtosecond projects matter onto real-space coordinates, rebuilds graphs, and recomputes ground-state electrons or static descriptors. Here we evolve matter continuously in symmetry- and conservation-preserving latent manifolds, decoding coordinates, densities, bands, or vortices only on demand. At the electronic core, variational self-consistent electro-atomic descriptors minimize a strictly convex $O(3)$-equivariant multipole energy at inference--enforcing Hellmann-Feynman forces, Sternheimer adjoints, and phonon-softening Hessians--while a supply-demand loss prevents polar rank collapse. On deformed megabar hydrides, test-time relaxation cuts deformation-density error nearly fourfold (to $0.55\\%$) and lowers fixed-density near-Fermi band error from 52 to 8 meV. Across four regimes, device-resident adiabatic dynamics on $C^2$-blended charts removes switching jumps and accelerates crystal MD by 53--60$\\times$; electronic-bath coupling conserves non-adiabatic energy to 0.02 meV/atom and matches the ultrafast electron-diffraction plateau in laser-heated fcc Al; one-pass bidirectional inference proposes ion-migration and catalytic paths with 13--50$\\times$ fewer force calls than climbing-image NEB; and a $U(1)$ complex-symplectic field models superfluid $^4$He, conserving particle number to machine precision, recovering the roton minimum without dispersion labels, accelerating 3D dynamics by 68$\\times$, and capturing Ag dopants in quantized vortex cores. Decoupling symmetry-preserving evolution representations from on-demand real-space observation--while pairing internal invariants with external readouts to pinpoint physical boundaries--establishes a general blueprint for microscopic world models across condensed matter, chemical kinetics, and quantum fluids.",
+    "category": "cond-mat.mtrl-sci",
+    "link": "https://arxiv.org/abs/2612.24987v1",
+    "topic": "材料/材料科学"
+  },
+  {
+    "id": "http://arxiv.org/abs/2612.24955v1",
+    "title": "Enhancement of exchange interactions and spin-driven polarization at iodine vacancies in monolayer NiI$_2$",
+    "published": "2026-12-15T17:37:21Z",
+    "authors": [
+      "Ali Ghojavand",
+      "Eric Bousquet",
+      "Cem Sevik",
+      "Milorad V. Milošević"
+    ],
+    "abstract": "Type-II multiferroics, in which ferroelectricity is driven by spin order, offer intrinsically strong magnetoelectric coupling but suffer from a weak electric polarization. Using monolayer NiI$_2$ as a model system, we show that native iodine vacancies can overcome this limitation. Combining first-principles calculations with an extended spin Hamiltonian, we find that an iodine vacancy pulls Ni $e_g$ states into the band gap, boosting the neighboring exchange fifteenfold and switching on Dzyaloshinskii--Moriya interactions forbidden in the pristine lattice. This local reconstruction triples the spin-induced polarization at the vacancy. Remarkably, this atomic-scale amplification persists at the macroscopic scale, where raising the vacancy concentration from 0.15\\% to 1.4\\% enhances the net polarization by 44\\%, establishing the vacancy density as a control parameter for engineering 2D multiferroics.",
+    "category": "cond-mat.mtrl-sci",
+    "link": "https://arxiv.org/abs/2612.24955v1",
+    "topic": "材料/材料科学"
+  },
+  {
+    "id": "http://arxiv.org/abs/2612.24899v1",
+    "title": "The fate of a grain boundary is governed by its network environment",
+    "published": "2026-12-15T17:10:50Z",
+    "authors": [
+      "V. S. Venkatesh",
+      "Y. Zhang",
+      "W. Ludwig",
+      "P. Staublin",
+      "K. Thornton",
+      "A. J. Shahani"
+    ],
+    "abstract": "Polycrystalline materials derive many of their properties from networks of interacting grain boundaries that evolve during processing. Although models and theories of grain growth have advanced considerably, it remains difficult to determine which features of real grain-boundary networks control their evolution. Here we train a graph neural network with topology-aware physical constraints directly on four-dimensional (three-dimensional space- and time-resolved) synchrotron diffraction contrast x-ray tomography data comprising more than 20,000 tracked grain boundaries to predict whether individual boundaries persist, appear, or disappear upon annealing. The model correctly classifies over 84% of topological events and transfers successfully to new experimental conditions. Analysis of the trained model reveals that the fate of a boundary is governed by network environment rather than by boundary properties alone. Comparison with phase-field simulations further identifies which descriptors are missing from current grain-growth models, providing a roadmap for incorporating experimentally-observed network effects into predictive theories of microstructure evolution.",
+    "category": "cond-mat.mtrl-sci",
+    "link": "https://arxiv.org/abs/2612.24899v1",
+    "topic": "材料/材料科学"
+  },
+  {
+    "id": "http://arxiv.org/abs/2612.24767v1",
+    "title": "Unconventional Magnetism at Crystal Surfaces and under Electric Fields",
+    "published": "2026-12-15T16:07:14Z",
+    "authors": [
+      "Ziyin Song",
+      "Zhong Fang",
+      "Hongming Weng",
+      "Xun-Jiang Luo"
+    ],
+    "abstract": "Compensated magnets can host nonrelativistic, momentum-dependent spin textures, yet bulk magnetic symmetries often forbid spin polarization at generic momenta. Here we develop a unified spin-space-group framework to classify these textures in the bulk, on momentum planes transverse to an electric field, and at ideal crystal surfaces. The resulting subgroup hierarchy determines the allowed spin dimensionality, momentum parity, and lowest-order harmonics in each independent spin channel. Applying this framework to 1,213 symmetry-compensated magnetic structures in MAGNDATA, we identify 850 with vanishing spin polarization at generic bulk momenta. For primitive Miller indices up to two in absolute value, 450 of these structures allow a compensated texture on at least one surface and 296 on at least one transverse field plane. The full survey yields 17 distinct compensated wave patterns at surfaces and 21 on field planes, spanning even-, odd-, hybrid-, and mixed-wave classes. First-principles calculations for coplanar FeGe$_2$ reveal two independent $g$-wave spin components on the Ge-terminated (001) surface and a single $d$-wave component on (110), leading to distinct nodal patterns in spin-dependent quasiparticle interference. In coplanar La$_2$Co$_3$, the Co-terminated (100) surface hosts a hybrid $(p,d)$ texture, whereas an electric field normal to (100) permits only a $p$-wave channel on the transverse momentum plane. We also derive selection rules linking $p$- and $d$-wave textures to layer-resolved Edelstein and spin-conductivity responses and show that magnetic stacking controls their addition or cancellation in films. These results establish crystal surfaces and electric fields as complementary routes to engineer unconventional magnets and their associated responses without changing the underlying magnetic order.",
+    "category": "cond-mat.mtrl-sci",
+    "link": "https://arxiv.org/abs/2612.24767v1",
+    "topic": "材料/材料科学"
+  },
+  {
+    "id": "http://arxiv.org/abs/2612.24743v1",
+    "title": "Tailoring Interfacial Properties of Polymer Grafted Nanoparticle Composites via Loop-Linear Topological Graft Blends",
+    "published": "2026-12-15T15:58:38Z",
+    "authors": [
+      "Sri Maddukuri",
+      "Christopher Mbonu",
+      "Arman Moussavi",
+      "Pinar Akcora",
+      "Sinan Keten"
+    ],
+    "abstract": "Grafting polymers covalently to spherical nanoparticles (-gNPs) enables simultaneous control of dispersion, packing, and interfacial energy. Despite extensive studies on linear-grafted composites, the role of graft chain topology on graft brush conformation and interfacial miscibility with surrounding matrix remains poorly understood. To address this gap, poly(methyl methacrylate) (PMMA) loop-grafted nanoparticles are synthesized using the thiol-ene click reaction that connects thiol ends of linear PMMA grafts with the alkene groups of divinylbenzene. The reaction occurring at low particle solution concentrations converts only a fraction of linears into non-concatenated loops, leaving the quantification of fraction of loops and linears a challenging task for experiments. The mixture of loop and linear grafts on the same particle is instead explored computationally as a new strategy to control the interfacial properties by varying loop graft fraction (lambda_loop = 0, 0.5, and 1). Chemistry-specific coarse-grained molecular dynamics (MD) simulations are employed to investigate this effect of loop graft fraction on properties. Results show that loop grafts swell via threading with both linear grafts and matrix chains in lambda_loop = 0.5 composite, which topology-resolved entanglement analysis quantifies as loop-matrix and loop-linear primitive-path kinks. This swelling enhances the relative viscosity of loop-grafted nanocomposites as shown in both experiments and simulations. Ultimately, this work resolves how linear chains influence the conformation of loops, and establishes the loop graft fraction, lambda_loop, as a new control parameter for tuning graft conformation and interfacial mixing in grafted nanoparticle composites.",
+    "category": "cond-mat.mtrl-sci",
+    "link": "https://arxiv.org/abs/2612.24743v1",
+    "topic": "材料/材料科学"
+  },
+  {
+    "id": "http://arxiv.org/abs/2612.24738v1",
+    "title": "Crystallographic texture and magnetic anisotropy of CeCo5 nanomagnets with functional gradient prepared via a simple melt-spinning route",
+    "published": "2026-12-15T15:57:22Z",
+    "authors": [
+      "Liang Zha",
+      "Fanggui Wang",
+      "Zhongchong Lin",
+      "Wenyun Yang",
+      "Honglin Du",
+      "Changsheng Wang",
+      "Renchao Che",
+      "Jinbo Yang"
+    ],
+    "abstract": "The abundance and low cost of Ce make CeCo5 attractive for permanent magnets, yet simultaneously controlling phase purity, crystallographic texture, and grain size remains challenging. Here, we show that single-phase CeCo5 ribbons develop a self-organized texture gradient and pronounced magnetic anisotropy during melt spinning. We prepared precursor ingots by arc melting high-purity Ce and Co and spun the ribbons at wheel speeds of 40 and 50 m/s. Refinement of neutron diffraction data at 293 K confirms the hexagonal CaCu5-type structure (space group P6/mmm, a = 4.952(1) Å, c = 3.979(1) Å) and ferromagnetic order with propagation vector k = (0, 0, 0). Surface-resolved X-ray diffraction reveals a pronounced c-axis texture on the wheel side, with the magnetic easy axes preferentially aligned parallel to the ribbon plane. On the free side, grain orientations are nearly random. We attribute this texture gradient to directional solidification driven by faster cooling at the wheel interface than at the free surface. The in-plane remanence ratio (Mr/Ms) exceeds the out-of-plane value in both ribbons (0.60 vs 0.38 at 40 m/s and 0.58 vs 0.33 at 50 m/s). Transmission electron microscopy shows that increasing the wheel speed from 40 to 50 m/s reduces the grain size from approximately 400 to 300 nm. Lorentz transmission electron microscopy reveals a corresponding transition from faint quasi-single-domain features to distinct ripple-like and labyrinthine multidomain patterns, consistent with stronger exchange coupling and domain-wall pinning in the finer-grained ribbon. These findings suggest that the asymmetric cooling inherent in melt spinning offers a scalable route to tailoring texture and magnetic anisotropy in CeCo5 permanent magnets.",
+    "category": "cond-mat.mtrl-sci",
+    "link": "https://arxiv.org/abs/2612.24738v1",
+    "topic": "材料/材料科学"
+  },
+  {
+    "id": "http://arxiv.org/abs/2612.24694v1",
+    "title": "Machine-learning inference of high-order moiré modulations in van der Waals heterostructures",
+    "published": "2026-12-15T15:37:01Z",
+    "authors": [
+      "Liwei Jing",
+      "Aleš Cahlík",
+      "Ziying Wang",
+      "Mohammad Amini",
+      "Büşra Gamze Arslan",
+      "Antti Karjasilta",
+      "Yuxiao Ding",
+      "Anshika Mishra",
+      "Javaria Arshad",
+      "Robert Drost",
+      "Shawulienu Kezilebieke",
+      "Peter Liljeroth",
+      "Adolfo O. Fumega"
+    ],
+    "abstract": "Moiré superlattices serve as a powerful tool for engineering emergent quantum phenomena in stacked two-dimensional materials. When several intrinsic length scales coexist, such as different atomic lattices or charge density wave phases, the resulting spatial patterns often display complex higher-order moiré modulations whose identification and interpretation remain challenging. Here, we introduce a general methodology to characterize the hierarchy of spatial modulations that emerge in vdW heterostructures. A plane-wave formalism captures how primary lattice wavevectors combine into higher-order periodicities, with the weights of all orders set by two physical parameters: the strength of the nonlinear response and the interlayer coupling. We implement it in the open-source package \\emph{mylattice}, which computes the exact Fourier spectrum of the model, and combine it with neural networks trained on synthetic scanning tunneling microscopy (STM) images to infer the parameters of the model directly from measured scans. Applied to STM images of epitaxially grown vdW heterostructures, the framework uncovers the high-order moiré modulations arising from the interplay of multiple length scales, enabling automated fine characterization of moiré-engineered materials.",
+    "category": "cond-mat.mtrl-sci",
+    "link": "https://arxiv.org/abs/2612.24694v1",
+    "topic": "材料/材料科学"
+  },
+  {
+    "id": "http://arxiv.org/abs/2612.24594v1",
+    "title": "Dark Exciton Dynamics in Rutile TiO2",
+    "published": "2026-12-15T14:46:39Z",
+    "authors": [
+      "Jiamin Wang",
+      "Lei Gao",
+      "Hai I. Wang",
+      "Mischa Bonn",
+      "Ye Yang"
+    ],
+    "abstract": "Weakly bound dark excitons remain largely inaccessible because of their vanishing oscillator strength and substantial spectral overlap with the free-carrier continuum. Here we directly resolve dark exciton dynamics in rutile TiO2 using time-resolved terahertz (THz) spectroscopy, which probes excitons through their electric-dipole-allowed intra-excitonic transitions. Following photoexcitation, the complex photoconductivity evolves from a predominantly Drude response to one featuring a Lorentz oscillator near 0.55 THz, assigned to the 1s-2p intra-excitonic transition, yielding in an exciton Rydberg energy of 3.1 meV. This spectral-weight transfer tracks the conversion of free carriers into excitons. Both free-carrier and exciton kinetics are extracted from the time-resolved photoconductivity. Their pump-fluence dependence indicates carrier-collision-assisted exciton dissociation, while the temperature-dependent measurements reveal an additional thermally activated contribution to the exciton dissociation. These results provide a consistent picture of dark exciton dynamics in rutile TiO2, opening a pathway to systematically probe and exploit excitons in TiO2-based photocatalysis and optoelectronics.",
+    "category": "cond-mat.mtrl-sci",
+    "link": "https://arxiv.org/abs/2612.24594v1",
+    "topic": "材料/材料科学"
+  },
+  {
+    "id": "http://arxiv.org/abs/2612.25073v1",
+    "title": "Doppler-induced frequency anticorrelation and temporal extrabunching in holographic thermal light",
+    "published": "2026-12-15T18:37:27Z",
+    "authors": [
+      "Wanting Hou",
+      "Wei Liu",
+      "Jun Xiong",
+      "Zhiyuan Ye"
+    ],
+    "abstract": "Holographic thermal light consists of two conjugate speckle fields produced by illuminating a moving random hologram with a laser. We show that transverse-momentum anticorrelation has a frequency counterpart and spatial extrabunching a temporal one. The mechanical motion used to generate speckle fluctuations also induces opposite Doppler shifts. At mirror positions, a blueshifted component brightens and fades with a component shifted equally far to the red. Recombining the fields reveals temporal extrabunching at zero delay and oscillations at the Doppler beat frequency. Pseudothermal light from a moving diffuser shows Doppler broadening without this anticorrelation.",
+    "category": "physics.app-ph",
+    "link": "https://arxiv.org/abs/2612.25073v1",
+    "topic": "材料/应用物理"
+  },
+  {
+    "id": "http://arxiv.org/abs/2612.24937v1",
+    "title": "Topology Optimization of Air-Cooled Heat Sinks: Design Strategies, Numerical Simulation, and Experimental Validation",
+    "published": "2026-12-15T17:28:43Z",
+    "authors": [
+      "Serouj Djabraian",
+      "Fabian Teichmann",
+      "Sebastian Müller"
+    ],
+    "abstract": "Topology optimization (TO) based on heat conduction alone avoids resolving the flow during the optimization and is therefore much cheaper than fully coupled formulations, but it tends to produce bulky designs with little wetted surface area. This study investigates how conduction-based TO performs under forced air convection compared with conventional plate fin and pin fin heat sinks. Six TO designs were obtained in 2D and 3D from three formulations: pure heat conduction, pure heat conduction with a maximum length-scale constraint, including a new anisotropic constraint for 3D designs, and heat conduction with a uniform convective sink. These designs and eight benchmark heat sinks of the same target solid volume fraction were evaluated with conjugate heat transfer (CHT) simulations, and eight heat sinks were investment cast from AlSi12 and tested in a wind tunnel. The measured and simulated thermal resistances deviate by 6.8% on average, which is of the same order as the experimental uncertainty, and the experiments reproduce the ranking of the designs. Without the length-scale constraint, the TO designs are outperformed by the benchmarks. With the constraint, both the 2D and the 3D design lie on the Pareto front of the investigated designs in terms of thermal resistance and pressure drop, and the 3D design reduces the pressure drop of the unconstrained design by 39% at almost the same thermal resistance and with 26% less material. A maximum length-scale constraint therefore makes conduction-based TO competitive with conventional heat sinks under forced convection.",
+    "category": "physics.app-ph",
+    "link": "https://arxiv.org/abs/2612.24937v1",
+    "topic": "材料/应用物理"
+  },
+  {
+    "id": "http://arxiv.org/abs/2612.24700v1",
+    "title": "Frequency stability transfer between lasers separated by 180 nm through an unbalanced interferometer assisted by an acousto-Optic tunable filter",
+    "published": "2026-12-15T15:39:39Z",
+    "authors": [
+      "Mathias Polverino",
+      "Sacha Welinski",
+      "Vincent Crozatier",
+      "Alienor Rouxel",
+      "Eder Vera Guzman",
+      "Gabriel Boccara",
+      "Fabienne Goldfarb",
+      "Fabien Bretenaker",
+      "Perrine Berger",
+      "Loic Morvan"
+    ],
+    "abstract": "We demonstrate an optical frequency stability transfer between two lasers separated by 180 nm using an unbalanced interferometer and an acousto-optic tunable filter. The controlled laser achieved a relative stability better than $1\\times{}10^{-10}$ up to $2\\times{}10^{3}$s, showcased through the phenomenon of Electromagnetically Induced Transparency. The lock enables frequency tuning over hundreds of MHz while preserving stability and low-frequency noise operation. This method requires minimal laser power and provides continuous and broadband differentiated control over the stabilized lasers, paving the way for a multi-wavelength and compact laser control architecture compatible with quantum applications.",
+    "category": "physics.app-ph",
+    "link": "https://arxiv.org/abs/2612.24700v1",
+    "topic": "材料/应用物理"
+  },
+  {
+    "id": "http://arxiv.org/abs/2612.24573v1",
+    "title": "Gigacount-per-second single-photon detection with sub-50-ps timing jitter using superconducting nanowires",
+    "published": "2026-12-15T14:37:37Z",
+    "authors": [
+      "Dianpeng Wang",
+      "Jia Huang",
+      "Hao Liu",
+      "Haoji Wang",
+      "Hongxin Xu",
+      "Huiqin Yu",
+      "Jiamin Xiong",
+      "Zhiyun Shu",
+      "Lixing You",
+      "Hao Li"
+    ],
+    "abstract": "High-throughput single-photon detection with high temporal resolution remains a critical bottleneck in advanced photonic systems. Despite remarkable advances in superconducting nanowire single-photon detectors (SNSPDs) that have enabled deep-space laser communication and high-rate quantum key distribution, achieving gigacount-per-second (Gcps) detection rates with picosecond timing precision simultaneously remains challenging owing to the trade-off between count rate and timing jitter arising from the interplay between intrinsic nanowire recovery dynamics and readout circuitry. Here, we address this challenge by combining parallel-operated superconducting nanowires with memory-configurable readout (MCR). By matching the electrical memory timescale to the intrinsic nanowire recovery timescale and employing pole-zero compensation, this architecture suppresses readout-induced timing degradation, preserves stable operation, and mitigates the trade-off between count rate and timing jitter. The fabricated detector system with 32 nanowires achieves an average timing jitter of 17.1 ps at low count rates, maintains 47 ps timing jitter at an aggregate count rate of 1 Gcps with an absolute system detection efficiency (SDE) of 54.8%, and reaches a maximum SDE of 75.1% and aggregate count rate of 4.5 Gcps. These results open a new route to high-throughput, high-time-resolution single-photon detection for photonic sensing, communication, and quantum optical systems.",
+    "category": "physics.app-ph",
+    "link": "https://arxiv.org/abs/2612.24573v1",
+    "topic": "材料/应用物理"
+  },
+  {
+    "id": "http://arxiv.org/abs/2612.24453v1",
+    "title": "Rethinking the amplified spontaneous emission threshold in semiconductor thin films",
+    "published": "2026-12-15T13:21:25Z",
+    "authors": [
+      "Georg Merklin",
+      "Enzo Jean-Woldemar",
+      "Isabelle Hantonne",
+      "Fabrice Mathevet",
+      "Chihaya Adachi",
+      "Arnaud Jollivet",
+      "Sébastien Forget",
+      "Sébastien Chénais"
+    ],
+    "abstract": "In the race towards electrically driven lasers based on organic semiconductors, hybrid perovskites, or colloidal quantum dots, the Amplified Spontaneous Emission (ASE) threshold is widely used to evaluate the lasing potential and guide material development. However, the lack of a rigorous physical definition limits its reliability as a quantitative figure of merit and may lead to erroneous measurements. Here we combine experiments on organic semiconductors with predictive numerical modeling to establish a framework for defining and determining ASE thresholds in optically pumped thin films excited by a narrow stripe. We show that the experimental ASE onset is a measurement-dependent pseudo-threshold rather than an intrinsic material property and can exceed the true value by more than one order of magnitude. While we identify waveguide transparency as the natural ASE threshold, pseudo-thresholds are governed by the product of stripe length and passive waveguide loss coefficient, while the stripe width only has a minor influence. The pump pulse duration affects transparency in a predictable manner. Finally, we show that measured thresholds can be converted into an intrinsic transparency threshold by simple analytical expressions, enabling ASE thresholds to become a robust metric for benchmarking emerging lasing materials.",
+    "category": "physics.app-ph",
+    "link": "https://arxiv.org/abs/2612.24453v1",
+    "topic": "材料/应用物理"
+  },
+  {
+    "id": "http://arxiv.org/abs/2612.24161v1",
+    "title": "Cryogenic Amplification, Sensing, and Frequency Mixing Using a Shunted Superconducting Heater Nanocryotron",
+    "published": "2026-12-15T10:17:57Z",
+    "authors": [
+      "Roald Jacobus Hendrik van der Kolk",
+      "Mischa Mikhailov",
+      "Jasper van der Boom",
+      "Behnoosh Babaghorbani",
+      "Hui Wang",
+      "Bruno Lopez-Rodriguez",
+      "Thomas Scholte",
+      "Thomas Deschamps",
+      "Val Zwiller",
+      "Mazhar N. Ali",
+      "Iman Esmaeil Zadeh"
+    ],
+    "abstract": "Superconducting circuits offer a promising platform for high speed, low power cryogenic signal processing and computation. This study demonstrates a Josephson junction-free superconducting device architecture based on a thermally coupled, resistively shunted nanowire that enables multifunctional cryogenic signal processing. The architecture in this work can be harnessed for amplification, mixing, and sensitive readout of weak signals. We experimentally demonstrate current gain up to 18.4, tuneable voltage controlled oscillatory (VCO) regimes with gain (K) of 19.93 MHz/$μ$A with integral non-linearity (INL) of 0.45%, and detection of weak signals down to 1.8 microvolt RMS with 92 nV/$\\sqrt{\\mathrm{Hz}}$ voltage noise or 0.12 nanoampere RMS with 0.63 pA/$\\sqrt{\\mathrm{Hz}}$ current noise. The interaction between Joule heated switching dynamics and the shunt resistor gives rise to stable, voltage-controlled oscillations. In addition, the same device operates as a signal mixer enabling frequency multiplication, illustrating its versatility as a unified platform. By avoiding Josephson junctions the architecture relaxes fabrication constraints while achieving all demonstrated functionality at 3K, providing a compact and tolerant platform for integrated cryogenic electronics.",
+    "category": "physics.app-ph",
+    "link": "https://arxiv.org/abs/2612.24161v1",
+    "topic": "材料/应用物理"
+  },
+  {
+    "id": "http://arxiv.org/abs/2612.24150v1",
+    "title": "Parity-Time Symmetric Brewster Metasurfaces",
+    "published": "2026-12-15T10:10:52Z",
+    "authors": [
+      "Baiyu Gan",
+      "Boyuan Chang",
+      "Xiangyi Duan",
+      "Jie Luo"
+    ],
+    "abstract": "Parity-time symmetry and the Brewster effect provide distinct mechanisms for reflectionless wave control, yet their interplay in metasurfaces remains largely unexplored. Here, we propose parity-time symmetric Brewster metasurfaces that support exceptional points and diabolic points in the presence of material loss and gain. The interplay between loss and gain gives rise to exceptional points associated with unidirectional reflectionlessness and enhanced sensitivity to refractive-index perturbations. By contrast, Fabry-Perot resonance and the Brewster effect give rise to two distinct types of diabolic points, both exhibiting bidirectional reflectionlessness. Notably, the Brewster diabolic point remains pinned at the Brewster angle as the loss-gain strength varies, enabling robust low-leakage signal transmission with strongly suppressed fields between the metasurfaces. Our findings reveal distinct routes to scattering degeneracies through the interplay of parity-time symmetry and the Brewster effect, with potential applications in optical sensing and secure communication.",
+    "category": "physics.app-ph",
+    "link": "https://arxiv.org/abs/2612.24150v1",
+    "topic": "材料/应用物理"
+  },
+  {
+    "id": "http://arxiv.org/abs/2612.23982v1",
+    "title": "Chiromagnonics: Enantiomer selective asymmetry in spin wave propagation in planar chiral nanostructures",
+    "published": "2026-12-15T08:13:32Z",
+    "authors": [
+      "Diksha Prajapati",
+      "Chandrima Banerjee"
+    ],
+    "abstract": "We ask the question: can spin wave propagation be tailored through artificial geometric chirality? When chirality coexists with magnetic order, it gives rise to asymmetric properties for counter propagating waves --- chiromagnonics, with an asymmetry set by the wave vector direction and geometric handedness of the local spin orientation. Using micromagnetic simulations, we investigated magnetization dynamics in planar bicomponent magnonic crystals composed of U-shape nanostructures, enantiomeric inverted U-shape counterparts and reference ring-shape geometry. The magnetic ground states reveal chiral spin textures in the U-shaped structures, leading to pronounced nonreciprocity in the magnonic dispersion and spectral intensity. Remarkably, the nonreciprocity reverses upon mirroring the geometry but remains unchanged under magnetic-field reversal, pointing its inequivalence with field induced effect. The findings demonstrate geometry-controlled, field-polarity-independent nonreciprocal spin-wave dynamics, offering new opportunities for geometry-tunable chiromagnonic functionality.",
+    "category": "physics.app-ph",
+    "link": "https://arxiv.org/abs/2612.23982v1",
+    "topic": "材料/应用物理"
+  },
+  {
+    "id": "http://arxiv.org/abs/2612.24978v1",
+    "title": "Dissipative cat qubits without buffer modes",
+    "published": "2026-12-15T17:49:17Z",
+    "authors": [
+      "Samuel Cailleaux",
+      "Philippe Campagne-Ibarcq"
+    ],
+    "abstract": "Engineered dissipation autonomously protects quantum information, most prominently in dissipative cat qubits, where a lossy buffer mode turns a nonlinear interaction into two-photon dissipation. In realistic circuits, the same interaction, together with the filters and parasitic modes around the buffer, also opens undesired dissipation channels and induces Lamb shifts that a single-mode description does not capture. We introduce a general framework for such circuits, which allows their design to be optimized beyond the single-buffer picture. In our approach, the mode that carries the quantum information, the memory, couples directly, through a Josephson coupler, to a structured linear environment, and we express its one- and two-photon loss rates, dephasing, and Lamb shifts in terms of the impedance $Z(ω)$ of the environment. The usual buffer formulas are recovered as the single-pole limit of our model, in which the adiabatic-elimination condition becomes a Markov condition on the correlation time of the environment. The ratio of the spurious one-photon loss rate to the two-photon loss rate is set by the out-of-band rejection of the environment, which the single pole of a buffer ties to its correlation time. With the same correlation time and phase fluctuations as a buffer, a band-pass filter of several coupled resonators raises the two-photon rate by a factor of order two and rejects spurious transitions by orders of magnitude. We then extend the treatment to several memories coupled to a common multiport environment, whose impedance matrix sets both the parametric interactions on which entangling gates rely and the dissipative channels that accompany them. Our formulation reduces the design of cat-qubit architectures to the well-established problem of microwave network synthesis, and lifts constraints inherent to single-buffer circuits.",
+    "category": "cond-mat.mes-hall",
+    "link": "https://arxiv.org/abs/2612.24978v1",
+    "topic": "材料/介观与纳米"
+  },
+  {
+    "id": "http://arxiv.org/abs/2612.24888v1",
+    "title": "Persistent Kondo correlations in asymptotically free electron spins",
+    "published": "2026-12-15T17:02:51Z",
+    "authors": [
+      "Jeongmin Oh",
+      "Theo A. Costi",
+      "F. Stefan Tautz",
+      "Ruslan Temirov",
+      "Taner Esat"
+    ],
+    "abstract": "The Kondo temperature sets the energy scale below which conduction electrons screen a localized spin. Far above this scale, the spin approaches asymptotic freedom. However, its exchange coupling to the metal electrons weakens only logarithmically, allowing correlations to persist at temperatures far above the Kondo scale. In this regime, spectral line shapes depend only weakly on the Kondo temperature, making the latter's experimental determination difficult, if not impossible, thus preventing the placement of the physical system in question on the universal Kondo scaling curve. Here we investigate a tunable class of asymptotically free spin-1/2 impurities, typified by two structurally related upright-standing molecular species on Ag(111). Although attempts to determine the Kondo temperature using conventional approaches fail, a global comparison of millikelvin tunnelling spectra across temperatures and magnetic fields with numerical renormalization group calculations reliably yields extremely small Kondo temperatures of approximately 1 nK and 100 fK, respectively. This not only reveals that an ostensibly free spin retains a measurable imprint of its metallic environment as far as 12 orders of magnitudes above the corresponding many-body energy scale, it also demonstrates that the persistent Kondo correlations of an asymptotically free spin are sufficient to locate any system showing the spin-1/2 Kondo effect on the universal Kondo scaling curve, even if no additional parameters or physical constraints are known or accessible.",
+    "category": "cond-mat.mes-hall",
+    "link": "https://arxiv.org/abs/2612.24888v1",
+    "topic": "材料/介观与纳米"
+  },
+  {
+    "id": "http://arxiv.org/abs/2612.24860v1",
+    "title": "Observation of phase-space topology",
+    "published": "2026-12-15T16:46:02Z",
+    "authors": [
+      "Wenna Zhang",
+      "Biye Xie"
+    ],
+    "abstract": "Topological physics rests on the bulk-boundary correspondence, whereby a momentum-space invariant dictates boundary modes in real space. The mode-shell correspondence instead defines topology in phase space, equating the signed number of enclosed modes with an invariant on the enclosing shell. Nevertheless, this correspondence has not yet been observed. Here we observe phase-space topology in acoustic lattices, where every bulk winding number vanishes, yet midgap modes of opposite chirality coincide in real space and are separated only in phase space. From the measured responses, we reconstruct the phase-space symbol, whose winding along each shell matches the chirality of the enclosed modes. Phase-space-resolved sources at a single position selectively excite modes of either chirality. These results establish phase space as an experimental setting for topological physics.",
+    "category": "cond-mat.mes-hall",
+    "link": "https://arxiv.org/abs/2612.24860v1",
+    "topic": "材料/介观与纳米"
+  },
+  {
+    "id": "http://arxiv.org/abs/2612.24827v1",
+    "title": "Disorder-induced localization of exciton polarons in doped two-dimensional semiconductors",
+    "published": "2026-12-15T16:34:58Z",
+    "authors": [
+      "Miguel Igrejas Barbosa",
+      "Richard Schmidt",
+      "Falko Pientka"
+    ],
+    "abstract": "Optical excitations in doped two-dimensional semiconductors are governed by the interplay between interactions with charge carriers and localization by disorder. Here, we develop a variational approach that incorporates both effects by mapping static point-like impurities onto a Bose-Einstein condensate of infinitely heavy bosons. We find that the resulting excitation spectrum is controlled by the competition between disorder binding and trion formation, giving rise to a low-energy disorder-localized polaron state, substantial broadening of the attractive polaron at intermediate doping, and enhanced effective mass renormalization. Finally, we show how decay into the localized state suppresses exciton diffusion at high carrier densities, providing a direct signature for time-resolved photoluminescence experiments.",
+    "category": "cond-mat.mes-hall",
+    "link": "https://arxiv.org/abs/2612.24827v1",
+    "topic": "材料/介观与纳米"
+  },
+  {
+    "id": "http://arxiv.org/abs/2612.24734v1",
+    "title": "Entanglement and quantum synchronization in chiral antiferromagnets",
+    "published": "2026-12-15T15:55:47Z",
+    "authors": [
+      "M. Wanic",
+      "W. Rudziński",
+      "C. Jasiukiewicz",
+      "A. Ernst",
+      "Z. Toklikishvili",
+      "X. Wang",
+      "J. Berakdar",
+      "M. Trybus",
+      "L. Chotorlishvili"
+    ],
+    "abstract": "We develop a Gaussian open-system description of magnon--magnon and magnon--photon correlations in a chiral antiferromagnetic bilayer coupled linearly to quantized resonant cavity modes. In contrast to uniform-mode cavity magnonics, we retain finite-wave-vector magnons whose propagation is nonreciprocal because of broken inversion symmetry and the Dzyaloshinskii--Moriya interaction (DMI). The analytical calculations employ a van der Waals antiferromagnet parameter set, whereas micromagnetic simulations of a synthetic antiferromagnet demonstrate the corresponding nonreciprocal dispersion and realistic excitation of finite- $\\bm k$ modes in the GHz regime which can be excited in the whole selected magnetic layer via microwave field or excite locally through nano-antenna. The linear Zeeman interaction considered here describes resonant single-photon--single-magnon conversion. By solving the complete multimode Langevin problem and reducing the resulting covariance matrix, we show that DMI makes the correlations direction selective and strongly modifies their wave-vector dependence. For the van der Waals parameter set, finite-wave-vector magnon pairs retain steady-state entanglement up to a higher critical temperature than the strict uniform mode. The uniform-mode entanglement survives over a finite low-temperature interval but is more rapidly suppressed by thermal noise. We showed that the synchronization diagnostic can remain appreciable in regions where the logarithmic negativity vanishes. This shows that the two quantities depend on different combinations of covariance-matrix elements; it does not imply residual entanglement or, by itself, certify a nonclassical resource. The formalism is applicable to van der Waals and synthetic antiferromagnets at their respective material, cavity, and temperature scales.",
+    "category": "cond-mat.mes-hall",
+    "link": "https://arxiv.org/abs/2612.24734v1",
+    "topic": "材料/介观与纳米"
+  },
+  {
+    "id": "http://arxiv.org/abs/2612.24698v1",
+    "title": "Thermodynamic spectroscopy of circular graphene nanostructures",
+    "published": "2026-12-15T15:38:26Z",
+    "authors": [
+      "Francisco J. Peña",
+      "Bastian Castorene",
+      "Felipe Mondaca",
+      "César D. Núñez",
+      "Nicolás Vidal-Silva",
+      "Patricio Vargas"
+    ],
+    "abstract": "We develop a unified equilibrium spectroscopy of graphene dots, rings, and antidots in a perpendicular magnetic field. Quantum capacitance, Kelvin thermopower, and fixed-$μ$ heat capacity probe complementary moments of confined Dirac spectra, distinguishing isolated resonances, multilevel overlap, and confinement gaps from particle-hole compensation. The ring exhibits the widest low-energy depletion, whereas the antidot approaches Landau-like organization. Effective-area normalization permits comparison with finite geometries while retaining the residual antidot-cutoff dependence. An independent atomistic size study supports the continuum dot's confinement-energy scale. Together, these responses provide a noninteracting framework for identifying geometry-dependent spectral signatures.",
+    "category": "cond-mat.mes-hall",
+    "link": "https://arxiv.org/abs/2612.24698v1",
+    "topic": "材料/介观与纳米"
+  },
+  {
+    "id": "http://arxiv.org/abs/2612.24658v1",
+    "title": "Heat exchange and charge noise in an anyonic nonequilibrium steady state",
+    "published": "2026-12-15T15:20:25Z",
+    "authors": [
+      "Navketan Batra"
+    ],
+    "abstract": "Fractional quantum Hall edges provide a setting for studying transport far from equilibrium in interacting one-dimensional systems. Under thermal bias, the modes that carry current can receive fluctuations from several reservoirs and need not follow Gibbs distribution at a single temperature. We study the nonequilibrium steady state formed when two adjacent channels on a particle-like Jain edge are supplied at different temperatures and coupled by quasiparticle tunneling. In this geometry, refermionization gives exact scattering relations, but the incoming fermions are correlated. We calculate their two- and four-point functions using the bosonic description of the edge, and obtain the heat current and delta-T noise at arbitrary tunneling strength. The heat current retains the Landauer form, whereas the noise depends on which channel is heated. This asymmetry probes the connected four-point correlations of the incoming fermions and is absent for independent fermions with the same occupations. With two constrictions, our setup forms an optical-like Mach-Zehnder interferometer, and both observables depend on the anyon braiding phase. We also derive an exact relation for the zero-frequency charge noise under simultaneous voltage and temperature biases that describes the crossover to fractional shot noise.",
+    "category": "cond-mat.mes-hall",
+    "link": "https://arxiv.org/abs/2612.24658v1",
+    "topic": "材料/介观与纳米"
+  },
+  {
+    "id": "http://arxiv.org/abs/2612.25046v1",
+    "title": "Modeling Interaction-Aware Driving Behavior using Graph-Based Representations and Multi-Agent Reinforcement Learning",
+    "published": "2026-12-15T18:25:18Z",
+    "authors": [
+      "Fabian Konstantinidis",
+      "Moritz Sackmann",
+      "Ulrich Hofmann",
+      "Christoph Stiller"
+    ],
+    "abstract": "Modeling the driving behavior of traffic participants in highly interactive traffic situations, such as roundabouts, poses a significant challenge due to the complex interactions and the variety of traffic situations. To address this task, we propose a combination of graph-based representations of the environment with MARL. By utilizing a graph-based representation of the local environment of each vehicle, our approach efficiently accounts for road structures and a varying number of surrounding vehicles interacting with each other. Building upon this representation, MARL enables us to learn a driving policy based on a minimal set of principles: drivers want to move along the road while avoiding collisions and maintaining comfortable accelerations. Sharing the learned policy among all agents allows us to leverage PPO, a policy gradient RL algorithm. To evaluate our proposed model, we conduct experiments in a roundabout scenario from the INTERACTION dataset and compare it to a model learned via BC. The results demonstrate that our proposed model is capable of maneuvering through dense traffic, indicating that our graph-based representation is well suitable for modeling and understanding complex road layouts and interactions between agents.",
+    "category": "cs.RO",
+    "link": "https://arxiv.org/abs/2612.25046v1",
+    "topic": "机械/机器人"
+  },
+  {
+    "id": "http://arxiv.org/abs/2612.25045v1",
+    "title": "NavMoments: Benchmarking Open-World Navigation Reasoning in Vision-Language Models",
+    "published": "2026-12-15T18:25:14Z",
+    "authors": [
+      "Zeyu Jiang",
+      "Xinhao Liu",
+      "Yubin Kuang",
+      "Yunsheng Tian",
+      "Jiayuan Mao",
+      "Jitendra Malik",
+      "Chen Feng"
+    ],
+    "abstract": "Vision-language models (VLMs) are increasingly used for robot navigation, yet evaluating them in the open world remains difficult: indoor simulations lack real-world visual complexity, real-robot trials are costly to scale, and episode-level success rates hide individual decision errors. We introduce NavMoments, a benchmark that decomposes navigation into step-level decisions across three core questions: where the robot can go now, where it should go next, and whether it remains on track. NavMoments spans six tasks and over 10K questions drawn from both real-world recordings and indoor simulators. To evaluate open-ended path planning without relying on reference trajectories, we annotate about 20K real frames with layered image-space masks of traversable terrain, embodiment-specific obstacles, and occluded ground. Evaluating sixteen proprietary and open-weight VLMs, we find that while simulation broadly preserves model rankings, it obscures critical failure modes that emerge on real footage. In real scenes, only six models outperform image-blind baselines across all tasks, and the strongest open-weight models still trail leading proprietary ones by 14 to 38 percentage points. Even the top-performing models frequently fail on partially occluded paths and need an estimated 6 to 110 seconds per decision, highlighting challenges in accurate open-world reasoning and real-time deployment.",
+    "category": "cs.RO",
+    "link": "https://arxiv.org/abs/2612.25045v1",
+    "topic": "机械/机器人"
+  },
+  {
+    "id": "http://arxiv.org/abs/2612.25028v1",
+    "title": "Parameter Sharing Reinforcement Learning for Modeling Multi-Agent Driving Behavior in Roundabout Scenarios",
+    "published": "2026-12-15T18:16:01Z",
+    "authors": [
+      "Fabian Konstantinidis",
+      "Moritz Sackmann",
+      "Oliver De Candido",
+      "Ulrich Hofmann",
+      "Jörn Thielecke",
+      "Wolfgang Utschick"
+    ],
+    "abstract": "Modeling other drivers' behavior in highly interactive traffic situations, such as roundabouts, is a challenging task. We address this task using a MARL approach that learns a driving policy based on a minimal set of assumptions: drivers want to move forward and avoid collisions while maintaining low accelerations. Each agent's actions depend only on his observation of the local environment; no explicit communication between agents is possible. In order to teach the agents to safely interact with each other, and for example, respect right-of-way rules, we use parameter sharing: During training all vehicles are controlled by the same policy and the aggregated experiences are used to improve the policy. Moreover, parameter sharing enables us to use the efficient SAC algorithm for training. The approach is evaluated in a roundabout setting with different traffic densities. Furthermore, the ability of the model to generalize is assessed in an untrained roundabout. In both settings, success rates above 97% demonstrate that a safe and transferable policy is learned.",
+    "category": "cs.RO",
+    "link": "https://arxiv.org/abs/2612.25028v1",
+    "topic": "机械/机器人"
+  },
+  {
+    "id": "http://arxiv.org/abs/2612.25131v1",
+    "title": "Data-driven Safety-critical Control under Additive Disturbances: Safety, Feasibility, and Stability",
+    "published": "2026-12-15T18:56:53Z",
+    "authors": [
+      "Xiaoyu Luo",
+      "Berrydal Moshe",
+      "Ricardo de Castro"
+    ],
+    "abstract": "Safety-critical control of unknown nonlinear systems is challenging when actuator-side disturbances compromise prediction accuracy and limited control authority restricts safety enforcement. In this paper, we develop a robust data-driven safety-critical control framework for unknown nonlinear control-affine discrete-time systems subject to bounded additive disturbances. Specifically, we first construct a data-driven one-step predictor incorporating a residual-driven compensation filter to partially compensate for the lumped disturbance arising from actuator-side disturbances and model mismatch. Then, we derive an explicit upper bound on the prediction error in terms of the disturbance bounds and filter parameters, and incorporate it into a robust discrete-time control barrier function (R-DTCBF) condition to establish forward invariance of the safe set under feasible safety corrections, without requiring an exact model, unbiased disturbance estimation, or vanishing prediction errors. Since this condition is generally nonlinear in the control input, we derive conservative affine sufficient conditions for the R-DTCBF constraints and establish necessary and sufficient feasibility criteria for both individual and simultaneous affine safety constraints under box-constrained inputs. Furthermore, we characterize the maximum admissible prediction uncertainty, revealing the interplay among prediction uncertainty, safety requirements, and available control authority. Finally, under a nominal tracking-contraction condition and bounded safety-correction variations, we establish uniform ultimate boundedness of the closed-loop tracking error, explicitly quantifying the effects of prediction uncertainty and safety-filter interventions. Physics-based simulations of a six-joint robotic manipulator validate the effectiveness of the proposed control strategy.",
+    "category": "eess.SY",
+    "link": "https://arxiv.org/abs/2612.25131v1",
+    "topic": "机械/系统与控制"
+  },
+  {
+    "id": "http://arxiv.org/abs/2612.25117v1",
+    "title": "World Model Planning for Autonomous Mobile Energy Storage in Distribution Network Restoration",
+    "published": "2026-12-15T18:52:45Z",
+    "authors": [
+      "Taoyuan Yu",
+      "Kui Wang",
+      "Jian Zhong",
+      "Zongdian Li",
+      "Tao Yu",
+      "Chen Chen"
+    ],
+    "abstract": "Autonomous electric vehicles (AVs) offer zero dispatch delay for rapid critical load restoration during distribution outages. However, the dispatcher must operate under telemetry packet loss and delay while contending with reduced vehicle mobility from traffic signals darkened by outages and operational design domain (ODD) limits. We formulate AV dispatch on a coupled power, road, and fleet system as a partially observable Markov decision process (POMDP) and propose a world model planner grounded in network physics. A recurrent state-space model (RSSM) trained on logged episodes samples belief particles of the hidden system states from lossy telemetry. Candidate plans are scored across particles using a single step of network physics plus the continuation value from complete-information mixed-integer linear programming (MILP), while a trust region retains an expected-state MILP anchor unless most particles favor switching. On a coupled IEEE 33-bus and Sioux Falls testbed, the planner reduces weighted energy not served (wENS) by 52.9 kWh, or 14.7\\%, compared with rolling MILP on stale telemetry, outperforms learned filtering and recurrent multi-agent reinforcement learning (MARL), closes 56\\% of the gap to a complete-information oracle, and transfers to an IEEE 69-bus system without retuning. Further diagnostics confirm that physical plan scoring restores true decision rankings where purely neural value estimates rank nearly at random.",
+    "category": "eess.SY",
+    "link": "https://arxiv.org/abs/2612.25117v1",
+    "topic": "机械/系统与控制"
+  },
+  {
+    "id": "http://arxiv.org/abs/2612.25113v1",
+    "title": "Certified Local Refinement of Neural Abstractions",
+    "published": "2026-12-15T18:51:42Z",
+    "authors": [
+      "El Houssine Bakhori",
+      "Sadek Belamfedel Alaoui",
+      "Yassine Kali",
+      "Adnane Saoud"
+    ],
+    "abstract": "A neural abstraction of a function is a ReLU network together with a certified bound on the approximation error. The input domain is covered by boxes, each with its own certified bound, and the global bound is the largest of them. To reduce this bound, one retrains the network and re-certifies every box, at a cost that grows with the number of boxes and the dimension. In this paper, we propose a new refinement strategy where we reduce the certified bound only on a selected region and leave the network unchanged everywhere else. A bottleneck adapter is added to the frozen network, and its correction is constrained during training to be exactly zero outside the region, so only the boxes that intersect it are re-certified. This locality constraint is generated on demand by a mixed-integer program, one inequality at a time, without enumerating the linear regions of the network. On the Van der Pol numerical example, the bound of the worst box falls from 0.822 to 0.316, the network is proved unchanged outside the region, and 4 of the 36 boxes are re-certified, with 1,893 certifier queries against 16,109 for a full re-certification. On 2,304 boxes, the query ratio reaches 19 at about half the wall-clock time. Global fine-tuning aimed at the region loosens 15 boxes outside it and raises the global bound to 0.959. Repeated worst-box corrections lower the global bound from 0.822 to 0.416, and from 0.120 to 0.094 on a three-dimensional system. The locality constraint is built in up to seven dimensions.",
+    "category": "eess.SY",
+    "link": "https://arxiv.org/abs/2612.25113v1",
+    "topic": "机械/系统与控制"
+  },
+  {
+    "id": "http://arxiv.org/abs/2612.25062v1",
+    "title": "Dynamic Modeling of Lettuce Growth Responses to Time-Varying Light Inputs: A Nonlinear State-Space Approach",
+    "published": "2026-12-15T18:33:58Z",
+    "authors": [
+      "Sajad Ahmadi",
+      "Eric J. Stallknecht",
+      "Javad Mohammadpour Velni"
+    ],
+    "abstract": "Daily images can reveal how greenhouse crops respond to changing light conditions before harvest. This paper reports the results of combining camera measurements and light records to estimate projected canopy area and harvest biomass of Hydrolique and Rabello lettuce. Separate cultivar models use records of photosynthetic photon flux density (PPFD) from sunlight and supplemental light, sampled every five minutes, together with an index of recent light exposure. These inputs are used to estimate daily changes in mean projected canopy area per plant, with final projected canopy area subsequently related to harvest mass. Model performance is evaluated by withholding complete growth records and estimating them with models fitted to the remaining data. Representing the dynamic light environment using the full PPFD time series reduced root mean squared error (RMSE) by approximately 17\\% compared with representing light using only daily light integral (DLI). Incorporating processed daily camera measurements to update model estimates further reduced RMSE by approximately 83\\%, resulting in an RMSE of 1.34 cm$^2$ per plant across cultivars. These daily errors quantify agreement between estimated projected canopy area from the model and the corresponding projected canopy area values derived from camera images. The workflow provides a reproducible link among plant images, intraday light profiles, growth dynamics, and harvest outcomes.",
+    "category": "eess.SY",
+    "link": "https://arxiv.org/abs/2612.25062v1",
+    "topic": "机械/系统与控制"
+  },
+  {
+    "id": "http://arxiv.org/abs/2612.25017v1",
+    "title": "Interacting particle systems for discrete-time Kullback--Leibler (KL) control",
+    "published": "2026-12-15T18:10:39Z",
+    "authors": [
+      "Anant A. Joshi",
+      "Sambhu Karumanchi",
+      "Naira Hovakimyan",
+      "Amirhossein Taghvaei",
+      "Prashant G. Mehta"
+    ],
+    "abstract": "We consider the discrete-time Kullback--Leibler (KL) control problem, in which the control cost is the KL divergence between the path measures of the controlled and uncontrolled systems. We extend the discrete-time framework of Ito and Kashima (2022) to dynamics that are only measurable in the state and control, and characterize the value function and the optimal policy by dynamic programming. The KL control problem is shown to be dual to Bayesian smoothing, wherein, the value function and the optimal policy are expressed in terms of the likelihood and the posterior distribution of the HMM, respectively. An interacting particle system (IPS) based on the ensemble Rauch--Tung--Striebel smoother is used to sample from the smoothing distribution. For linear quadratic problems, we show that the mean squared error of the IPS algorithm grows polynomially with the state dimension, whereas that of Model Predictive Path Integral control (MPPI) algorithm grows exponentially.",
+    "category": "eess.SY",
+    "link": "https://arxiv.org/abs/2612.25017v1",
+    "topic": "机械/系统与控制"
+  },
+  {
+    "id": "http://arxiv.org/abs/2612.25089v1",
+    "title": "Reinforcement Learning for Condition-Based Maintenance of Load-Sharing k-out-of-n Systems with Multi-State Degradation",
+    "published": "2026-12-15T18:42:46Z",
+    "authors": [
+      "Maryam Arabzadeh Jamali",
+      "Hoang Pham"
+    ],
+    "abstract": "This paper proposes a reinforcement learning framework for condition-based maintenance of load-sharing k-out-of-n systems subject to multi-state stochastic degradation. Components deteriorate through healthy, degraded, and failed states. Because both failures and degradation reduce the effective capacity of the system, load is redistributed among the remaining components, accelerating their deterioration. This coupling is captured by a bivariate continuous-time Markov chain that tracks the numbers of failed and degraded components, with transition intensities governed by capacity-weighted load-sharing acceleration factors. A production-shortfall penalty links the cost objective to operational performance. The maintenance problem is formulated as a semi-Markov decision process (SMDP) with event-driven decision epochs and holding-time-dependent costs, in which the controller selects among four preventive and corrective actions. A tabular Double Q-learning algorithm with elapsed-time discounting is developed for this SMDP, decoupling action selection from evaluation to reduce overestimation bias near the failure boundary. In a 3-out-of-6 pump-station case study, the learned policy performs within 1% of a value-iteration benchmark computed on a discretized decision-time approximation, substantially outperforms heuristic policies, and exhibits a state-dependent structure that a single threshold rule cannot represent. A scaling study shows that this accuracy is maintained as the state space grows, while the runtime grows more slowly than that of value iteration. Sensitivity analyses show that the learned policy avoids system failure in every scenario while adapting its structure to the operating and economic conditions.",
+    "category": "math.OC",
+    "link": "https://arxiv.org/abs/2612.25089v1",
+    "topic": "机械/优化与控制"
+  },
+  {
+    "id": "http://arxiv.org/abs/2612.24913v1",
+    "title": "Two Sharp Thresholds in Cyclic Multireference Alignment: Shift Recovery and SDP Tightness",
+    "published": "2026-12-15T17:18:23Z",
+    "authors": [
+      "Rui Zheng",
+      "Kun Zhang"
+    ],
+    "abstract": "For a fixed aperiodic signal of length $L\\ge3$ in independent isotropic Gaussian noise, we determine the shift recovery window on the scale $σ^2\\log n$ and the sharp SDP tightness boundary on the scale $σ^2\\log\\log n$ as $n\\to\\infty$ and $σ\\to0$. Between these scales the SDP uniquely solves the discrete problem with high probability although the true shifts are strictly suboptimal. Strictly above the tightness boundary, pairwise independence suffices for a strict gap with high probability. The same constants govern both population gaps. We give a sharp equivalent for the alignment gain and the exact double-logarithmic rate of the relaxation gap. At fixed positive noise the SDP is almost surely eventually inexact, answering the fixed-noise part of Bandeira's Open Problem 10.3 negatively.",
+    "category": "math.OC",
+    "link": "https://arxiv.org/abs/2612.24913v1",
+    "topic": "机械/优化与控制"
+  },
+  {
+    "id": "http://arxiv.org/abs/2612.25003v1",
+    "title": "Modulational instabilities of short-crested waves due to crossing seas in deep water",
+    "published": "2026-12-15T18:02:39Z",
+    "authors": [
+      "Malek Abid",
+      "Christian Kharif",
+      "Marc Francius"
+    ],
+    "abstract": "We investigate the modulational instability of weakly nonlinear short-crested waves (SCW) in deep water using a system of two coupled nonlinear Schrödinger equations (CNLS). SCW are formed by two identical progressive plane-wave trains crossing at an angle $2θ$, equivalently by reflection from a vertical sea wall with $θ_w=π/2-θ$. The unstable modes are interpreted using two quartet-resonance classes: class Ia couples the two fundamental components of the SCW to two sidebands, whereas class Ib consists of two degenerate quartet interactions associated separately with each incident wave train. For class Ib, we show that the dynamics of one incident wave is exactly governed by the classical scalar 1+1D NLS equation within the class of CNLS solutions for which the modulus of the second envelope remains spatially uniform and constant in time, its effect being reduced to a removable phase shift; the corresponding scalar-NLS maximal growth rate is independent of angle. Maximal growth rates are compared with results from the Euler and Zakharov equations. Agreement is good in the weak-steepness regime, especially for class Ib, while quantitative discrepancies increase with steepness. For class Ia, the CNLS prediction deteriorates for $θ_w<55^\\circ$ (equivalently $θ>35^\\circ$, i.e. crossing angle $2θ>70^\\circ$), where the reduced model approaches focusing--defocusing transition regimes.",
+    "category": "physics.flu-dyn",
+    "link": "https://arxiv.org/abs/2612.25003v1",
+    "topic": "机械/流体力学"
+  },
+  {
+    "id": "http://arxiv.org/abs/2612.24923v1",
+    "title": "Investigation of Nonlinear Eddy-Viscosity Models in Transonic Aerodynamics",
+    "published": "2026-12-15T17:20:47Z",
+    "authors": [
+      "Thamires das Chagas Silva",
+      "Murilo Luiz de Bitencourt",
+      "João Luiz F. Azevedo"
+    ],
+    "abstract": "This study is part of an ongoing validation process of nonlinear eddy-viscosity models in the simulation of aerodynamic flows relevant to the aeronautical industry. The development of this research is driven by the need for a cost-effective approach to improving flow prediction accuracy for industrial aeronautical applications. Despite the fact that the test cases here addressed are still fairly simple from a geometric perspective and are clearly verification/validation cases, they are quite representative of the flow phenomena of interest for the aeronautical industry. The overall aim of this research is to investigate nonlinear eddy-viscosity models as a viable alternative for industrial applications. Two explicit algebraic Reynolds stress models (EARSMs) are employed here, coupled with the 3-D Reynolds-averaged Navier-Stokes (RANS) equations. Results of the transonic flow over the OAT15A airfoil shown that these models have the potential to enhance the accuracy of external aerodynamic flow simulations while keeping a computational cost comparable to those of linear eddy-viscosity turbulence models, which remain the industry standard up to this date.",
+    "category": "physics.flu-dyn",
+    "link": "https://arxiv.org/abs/2612.24923v1",
+    "topic": "机械/流体力学"
+  },
+  {
+    "id": "http://arxiv.org/abs/2612.24901v1",
+    "title": "Three-dimensional modal and non-modal stability of the asymptotic suction boundary layer over porous and poroelastic walls: the reach of Squire's theorem",
+    "published": "2026-12-15T17:12:09Z",
+    "authors": [
+      "Ressa Octavianty",
+      "Triwanto Simanjuntak"
+    ],
+    "abstract": "The three-dimensional modal and non-modal stability of the asymptotic suction boundary layer (ASBL) is computed over rigid, porous and poroelastic walls from the modified Orr-Sommerfeld equation. The rigid wall is the reference: at $β= 0$ the critical Reynolds number and streamwise wavenumber $(Re_{c}, α_{c}) = (54378.7, 0.1555)$ agree with the hypergeometric-function values of Yalcin et al. to within $0.0001\\%$ in $Re_{c}$, and the $β$ sweep, over which $Re_{c}$ rises by a factor of $2.32$, is the exact re-minimized image of the two-dimensional neutral curve under Squire's theorem -- verified reference data. A poroelastic (compliant, permeable) wall with frequency-dependent admittance maps oblique modes onto a two-dimensional problem over a different, stiffer wall, and no Squire theorem follows. Direct spanwise-wavenumber scans nonetheless find two-dimensional disturbances to remain the most dangerous at the walls examined, on both the Tollmien-Schlichting branch and the unstable porous-core branch. At the compliant, permeable walls examined with $0.4 \\le a \\le 1$, that branch first becomes unstable at $Re_{c} = \\mathcal{O}(10^{2})$, a threshold set by permeability alone and of the same order as, though below, the Reynolds numbers at which the ASBL is observed to transition. Optimal transient growth over the permeable wall, by contrast, is nearly independent of permeability: the permeability that lowers the modal threshold by more than two orders of magnitude leaves the subcritical lift-up mechanism essentially untouched.",
+    "category": "physics.flu-dyn",
+    "link": "https://arxiv.org/abs/2612.24901v1",
+    "topic": "机械/流体力学"
+  },
+  {
+    "id": "http://arxiv.org/abs/2612.24890v1",
+    "title": "Evaluation of Explicit Algebraic Reynolds Stress Models for Turbulent Flow Simulations",
+    "published": "2026-12-15T17:04:49Z",
+    "authors": [
+      "Thamires das Chagas Silva",
+      "João Luiz F. Azevedo"
+    ],
+    "abstract": "Two explicit algebraic Reynolds stress models (EARSMs) are evaluated in the present work to simulate turbulent flows around aeronautical configurations. The paper solves the 3-D Reynolds-averaged Navier-Stokes (RANS) equations, coupled with appropriate turbulence closure models. Equations are discretized using a cell-centered, finite volume method for general unstructured grids. The main thrust of the work is to study the possible improvement in the representation of flight conditions in which there are shock waves, interaction between shock waves and boundary layers, or flows with separation. The present work is part of an effort concerned with evaluating the effects of more advanced turbulence models in the solution of such flows, at the same time that providing for a cost-effective flow simulation capability that could be used by industry. The test cases addressed in the paper, although still somewhat simplified, demonstrate that there is potential for improvement in the representation of transonic flows with shock waves with the use of the nonlinear turbulence models.",
+    "category": "physics.flu-dyn",
+    "link": "https://arxiv.org/abs/2612.24890v1",
+    "topic": "机械/流体力学"
+  },
+  {
+    "id": "http://arxiv.org/abs/2612.24319v1",
+    "title": "From Prediction to Discovery: Learning Climate Teleconnections with Graph-Guided State Space Models",
+    "published": "2026-12-15T12:00:36Z",
+    "authors": [
+      "Kexuan Zhang",
+      "Feini Huang",
+      "Paolo Frazzetto",
+      "Gustau Camps-Valls",
+      "Yang Tang",
+      "Juergen Kurths"
+    ],
+    "abstract": "Climate teleconnections play a fundamental role even in shaping regional climate variability, yet identifying physically meaningful interactions between geographically distant regions remains a longstanding challenge. Conventional correlation-based approaches often overlook nonlinear and directional climate dependencies, whereas deep learning models provide a powerful alternative for learning complex spatiotemporal interactions from data. We propose ClimFlow, a graph-guided state-space framework that reformulates complementary physical graphs of geographic proximity and atmospheric moisture transport as topology-aware ordering policies for selective state-space models. Building upon a trained forecasting model, we further develop a directional counterfactual intervention framework to quantify directed regional influences and identify model-implied directional teleconnections. Experiments on 46 IPCC AR6 land regions demonstrate that ClimFlow consistently outperforms representative GNN- and Transformer-based forecasting baselines. Beyond forecasting, the proposed model-based counterfactual analysis recovers established teleconnection pathways linking the Amazon, Southern Africa, the Middle East, and the South Asia-Tibetan Plateau region, while revealing shared patterns of remote land-atmosphere feedback and potential cascading climate interactions. These findings highlight the potential of ClimFlow as a physically informed hypothesis-generation framework for exploring global climate interactions, bridging predictive modeling and scientific discovery.",
+    "category": "cs.CE",
+    "link": "https://arxiv.org/abs/2612.24319v1",
+    "topic": "机械/计算工程"
+  },
+  {
+    "id": "http://arxiv.org/abs/2612.24313v1",
+    "title": "A mechanics-based approach to virtual deployment of braided flow diverters for cerebral aneurysms",
+    "published": "2026-12-15T11:57:04Z",
+    "authors": [
+      "Martin Frank",
+      "Ivo Steinbrecher",
+      "Julian Schwarting",
+      "Chiara Emrich",
+      "Matthias Mayr",
+      "Jan Kirschke",
+      "Alexander Popp"
+    ],
+    "abstract": "Flow-diverter treatment of cerebral aneurysms requires a device that conforms to the patient-specific vessel and covers the aneurysm neck. Predicting its deployed configuration before the intervention remains challenging. This work proposes a virtual deployment strategy for braided flow diverters based on fully resolved mechanics, including the interaction of the device with a deformable, prestressed arterial wall. Each wire is modeled as a geometrically exact Simo-Reissner beam, and an all-angle beam-to-beam contact formulation captures the transition from point to line contact between nearly parallel wires. A newly developed placement procedure gradually bends the catheter enclosing the device onto the deployment path and translates the clinical intervention into device compression, placement, and radial expansion. For strongly curved vessels, the deployment path is obtained from a centerline optimization that ensures its geometric admissibility. In a toroidal bending scenario, the variation of the pitch angle agrees well with established geometrical and experimental reference results. A parameter study on an aneurysm geometry examines how the nominal device diameter and initial braiding angle affect the axial position, deployed length, wall apposition, and local metal coverage ratio. In the investigated configurations, larger nominal diameters increase the device-vessel gap, whereas larger initial braiding angles locally increase the metal coverage ratio along the inner vessel curvature. Finally, in a clinically relevant patient-specific case, the simulation predicts a malapposition at the proximal device end, which illustrates the challenges of device selection. The proposed framework thereby provides a basis for the systematic comparison of devices and for patient-specific virtual treatment planning.",
+    "category": "cs.CE",
+    "link": "https://arxiv.org/abs/2612.24313v1",
+    "topic": "机械/计算工程"
+  },
+  {
+    "id": "http://arxiv.org/abs/2612.24264v1",
+    "title": "An LLM agent harness for plan-execution question answering in STEP-NC-based CNC machining",
+    "published": "2026-12-15T11:27:09Z",
+    "authors": [
+      "Mingkang Zhang",
+      "Wenlei Xiao",
+      "Songyuan Xue"
+    ],
+    "abstract": "Conversational machine monitoring lets operators query the data of computer numerical control (CNC) machine tools in natural language. Current systems work on time-stamped execution data. Adding the machining plan would let operators also ask which workingstep is running, what was planned for it, and how execution compared with the plan. This paper presents a large language model (LLM) agent harness for plan-execution question answering in STEP-NC-based CNC machining. The harness is the program around the LLM. It processes and checks the data, while the model only interprets the question and writes the answer. The harness links the STEP-NC plan and the execution data through the workingstep. It gives the agent typed query tools that return evidence, reports data availability and checks the numbers in each answer. We evaluated it on 1245 automatically scored questions over 24 machining tasks from four production machine tools with different CNC systems. The harness answered 97.5% correctly, against 27.1% for a re-implemented CNC-Talks baseline. With the same execution data, it already reached 40.4%, mainly on abstention and out-of-scope questions. Accuracy on questions about workingsteps, the plan and plan deviations rose from at most 13% for the baseline to above 95%. Ablations show that unit normalisation in the semantic layer is essential. In stress tests, asking the model to revise unsupported numbers did not remove them. The gains hold across five LLMs from three vendors, which all exceed 92%. Thus, the harness connects conversational monitoring with the machining plan.",
+    "category": "cs.CE",
+    "link": "https://arxiv.org/abs/2612.24264v1",
+    "topic": "机械/计算工程"
+  }
+]
